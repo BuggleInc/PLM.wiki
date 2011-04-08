@@ -1,14 +1,16 @@
 Here are some quick notes about how to hack on JLM. The documentation is a bit sparse, but that's a wiki. Feel free to improve it ;)
 
-# Git workflow
+## Git workflow
 
 The main thing for now is that the git worflow we are aiming at should follow the classical GitHub one. See for example [[https://github.com/diaspora/diaspora/wiki/Git-Workflow]]
 
-# Getting the translations to work
+-------------------------
+
+## Getting the translations to work
 
 To translate the exercises and lessons, we use [[http://po4a.alioth.debian.org/][PO4A]] project (PO for anything), which was designed to ease the maintainance of documentation translations. 
 
-## intalling po4a
+### intalling po4a
 
 The first thing to do is thus to get that software and install it. It's realy trivial on debian and ubuntu boxes :
 
@@ -16,7 +18,7 @@ The first thing to do is thus to get that software and install it. It's realy tr
 
 It should be quite simple on other linux flavors, too. Installing the beast on Windows or OSX is more adventurous, and there is no ready to use path for this. We managed to get it working on Gérald OSX, but it involved editing some of the installation files manually. Sorry about it. If you manage to get a nice way to do it, please document it in this wiki. As we know quite well the po4a guys, we could also get changes integrated if needed.
 
-## Translation workflow
+### Translation workflow
 
 Here is the big picture from the po4a documentation:
 
@@ -31,6 +33,6 @@ That is to say that all html files written manually should be in english. If you
 
 It may sound a bit strange at the first glance, but it's quite simple at the end. Check the [[po4a documentation|http://po4a.alioth.debian.org/man/man1/po4a.1.php]], it's quite complete.
 
-## Adding a new file to translate
+### Adding a new file to translate
 
 Simply add a line in the po4a.conf file at the root of the JLM project. The syntax should be quite self-explanatory, but the [[po4a documentation|http://po4a.alioth.debian.org/man/man1/po4a.1.php]] is there for you if you don't feel so.
