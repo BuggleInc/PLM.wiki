@@ -1,3 +1,5 @@
+Here are some quick notes about how to hack on JLM. The documentation is a bit sparse, but that's a wiki. Feel free to improve it ;)
+
 # Git workflow
 
 The main thing for now is that the git worflow we are aiming at should follow the classical GitHub one. See for example [[https://github.com/diaspora/diaspora/wiki/Git-Workflow]]
