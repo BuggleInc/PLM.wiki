@@ -17,4 +17,4 @@ h2. Roadmap
 
 h2. Design
 
-!http://dl.dropbox.com/u/2755540/jlm_console_design.jpg(JLM Console design)!
+!http://dl.dropbox.com/u/4629412/jlm%20console-v1.png(JLM Console design)!
