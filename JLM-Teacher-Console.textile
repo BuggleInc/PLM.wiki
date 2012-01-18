@@ -13,3 +13,7 @@ h2. Roadmap
 ** Look and save indicators to identify a student being blocked.
 # Then, we'll send the data to Google App Engine, store them and see how we can present this data to the teacher.
 # Implement a way for the student to request help from the teacher (help button).
+
+h2. Design
+
+!http://dl.dropbox.com/u/2755540/jlm_console_design.jpg(JLM Console design)!
