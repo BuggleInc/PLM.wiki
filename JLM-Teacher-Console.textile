@@ -1,4 +1,5 @@
 h2. Objectives
+
 The goal of this project is to give teachers the tools:
 * to spot students having difficulties completing the JLM exercises, 
 * to prepare a batch of exercises to be done during a class,
