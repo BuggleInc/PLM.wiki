@@ -5,3 +5,4 @@ The JLM documentation is ways too sparse for now, and if you feel like documenti
 Existing pages:
 
 *  [[JLM hacker documentation]].
+*  [[How to]]
