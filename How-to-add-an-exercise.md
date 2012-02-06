@@ -8,9 +8,9 @@ If you want to create a whole new lesson, see [[How to create a lesson]]
 * Notice how to add an exercise :  
 ```
       protected void loadExercises() {  
-      addExercise(new MyFirstExercise(this));  
-      addExercise(new MySecondExercise(this)); 
-      addExercise(new MyThirdExercise(this));  
+          addExercise(new MyFirstExercise(this));  
+          addExercise(new MySecondExercise(this)); 
+          addExercise(new MyThirdExercise(this));  
       }
 ```
 3. Now all you need is to create your _Exercise_ class. It needs to extend _ExerciseTemplated_
