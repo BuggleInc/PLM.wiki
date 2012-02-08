@@ -22,4 +22,7 @@ public class Main extends Lesson {
 
 3. Edit a HTML description for your lesson : myLesson.html
 
-4. 
+4. Edit the lessons.chooser.LessonChooser.html to add your lesson and a link to it. 
+```
+<li> <a href="lesson://lessons.myPackage"> Name your lesson </a> Description of whatever your lesson is supposed to teach </li> 
+```
