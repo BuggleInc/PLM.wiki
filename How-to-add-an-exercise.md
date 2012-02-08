@@ -13,6 +13,9 @@ protected void loadExercises() {
     addExercise(new MyThirdExercise(this));  
 }
 ```
-3. Now all you need is to create your _Exercise_ class. It needs to extend _ExerciseTemplated_
-The constructor takes a Lesson as a parameter, just start with 
-`super(lesson)`
+3. Now you need to create your _Exercise_ class. It needs to extend _ExerciseTemplated_
+* The constructor takes a Lesson as a parameter, just start with `super(lesson)`.  
+* Create a world (any class extending _World_)
+* Call `setup(myWorld)`
+
+4. Create a class extending the entity of the world you've chosen. 
