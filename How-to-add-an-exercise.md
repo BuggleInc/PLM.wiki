@@ -14,4 +14,5 @@ protected void loadExercises() {
 }
 ```
 3. Now all you need is to create your _Exercise_ class. It needs to extend _ExerciseTemplated_
-The lesson you'll have to add in its constructor will be t
+The constructor takes a Lesson as a parameter, just start with 
+`super(lesson)`
