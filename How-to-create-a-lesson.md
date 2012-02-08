@@ -1,6 +1,5 @@
 1. Create a new package in _lessons_  
-2. Create a Main class extending _Lesson_ and a MyExercise class extending ExerciseTemplated. 
-
+2. Create a Main class extending _Lesson_ and a MyExercise class extending ExerciseTemplated.
 ```
 public class MyExercise extends ExerciseTemplated {
 
