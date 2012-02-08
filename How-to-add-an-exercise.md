@@ -29,3 +29,8 @@ The Entity class contains a `run()` method which contains the solution code and 
 /* END SOLUTION */
 /* END TEMPLATE * 
 ```
+
+5. Add the new exercise in the Main class the same way as in 2.  
+`addExercice(new MyExercice(this))`  
+
+6. Add a HTML description file MyExercice.html
