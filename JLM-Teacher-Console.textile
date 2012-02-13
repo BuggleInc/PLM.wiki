@@ -25,8 +25,9 @@ See documentation at [[http://code.google.com/appengine/]]
 See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 
 h3. Transfers between client and server
-Which is the best solution :
+
+Which one is the best solution:
 * XML or JSON,
-* Serialized java objects,
+* Serialized Java objects,
 * RMI
 ... that is the question!
