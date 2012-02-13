@@ -23,3 +23,10 @@ h2. Server at Google App Engine
 
 See documentation at [[http://code.google.com/appengine/]]
 See the server code at [[https://github.com/Amatsuyu/JLMServer]].
+
+h3. Transfers between client and server
+Which is the best solution :
+* XML or JSON,
+* Serialized java objects,
+* RMI
+... that is the question!
