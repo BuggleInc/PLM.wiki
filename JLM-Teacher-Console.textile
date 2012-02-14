@@ -26,8 +26,9 @@ See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 
 h3. Transfers between client and server
 
-Which one is the best solution:
+Which way is the best one:
+* simple POST/GET requests,
 * XML or JSON,
-* Serialized Java objects,
+* serialized Java objects,
 * RMI
 ... that is the question!
