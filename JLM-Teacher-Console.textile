@@ -32,3 +32,6 @@ Which way is the best one:
 * serialized Java objects,
 * RMI
 ... that is the question!
+
+h3. TODO
+Allow to deploy JLMServer to different GAE servers
