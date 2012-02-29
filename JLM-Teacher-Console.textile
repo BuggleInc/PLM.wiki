@@ -39,4 +39,4 @@ h3. TODO
 * Allow to load lessons from the server
 * Display results in a nice graph (codingbat.com/progress-graphs.html)
 * Add passwords to administrate courses
-* 
+* Abstraction for the ServerSpy (GAE less intelligent)
