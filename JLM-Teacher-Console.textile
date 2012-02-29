@@ -35,4 +35,8 @@ Which way is the best one:
 
 h3. TODO
 
-Allow to deploy JLMServer to different GAE servers
+* Allow to deploy JLMServer to different GAE servers
+* Allow to load lessons from the server
+* Display results in a nice graph (codingbat.com/progress-graphs.html)
+* Add passwords to administrate courses
+* 
