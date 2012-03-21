@@ -32,3 +32,4 @@ h3. TODO
 * Add passwords to administrate courses
 * Abstraction for the ServerSpy (GAE less intelligent)
 * Use JSON to send data to server
+* Send exercise source code to server
