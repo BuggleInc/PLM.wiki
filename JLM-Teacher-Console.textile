@@ -28,16 +28,17 @@ h3. Requests from the teacher
 
 h4. Questions:
 
-* Who's here?
+Who's here?
 
 Who needs help?
 * Who calls me?
 * Who did not try anything?
 * Who did not succeed?
 
-* Who works well?
+Who works well?
 
-Events:
+h4. Events:
+
 * Join/Leave
 * Heart beat
 * Help Me/Discard Me
