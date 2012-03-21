@@ -24,6 +24,21 @@ h2. Server at Google App Engine
 See documentation at [[http://code.google.com/appengine/]]
 See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 
+h3. Requests from the teacher
+
+Questions:
+* Who's here?
+* Who calls me?
+* Who did not try anything?
+* Who did not succeed?
+* Who works well?
+
+Events:
+* Join/Leave
+* Heart beat
+* Help Me/Discard Me
+* Exo Switch
+
 h3. TODO
 
 * Allow to deploy JLMServer to different GAE servers (see [[http://code.google.com/intl/en/appengine/docs/java/tools/uploadinganapp.html]])
