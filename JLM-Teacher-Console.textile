@@ -24,15 +24,6 @@ h2. Server at Google App Engine
 See documentation at [[http://code.google.com/appengine/]]
 See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 
-h3. Transfers between client and server
-
-Which way is the best one:
-* simple POST/GET requests,
-* XML or JSON,
-* serialized Java objects,
-* RMI
-... that is the question!
-
 h3. TODO
 
 * Allow to deploy JLMServer to different GAE servers (see [[http://code.google.com/intl/en/appengine/docs/java/tools/uploadinganapp.html]])
@@ -40,3 +31,4 @@ h3. TODO
 * Display results in a nice graph ([[http://codingbat.com/progress-graphs.html]])
 * Add passwords to administrate courses
 * Abstraction for the ServerSpy (GAE less intelligent)
+* Use JSON to send data to server
