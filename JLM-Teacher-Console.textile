@@ -40,10 +40,10 @@ Who works well?
 h4. Events:
 
 * Join/Leave
-* Heart beat
+* Heartbeat (status report)
 * Help Me/Discard Me
-* Exo Switch
-* Exo Run
+* Exercise Switch
+* Exercise Run
 
 h2. TODO
 
