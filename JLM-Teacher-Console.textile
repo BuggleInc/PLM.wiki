@@ -26,11 +26,15 @@ See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 
 h3. Requests from the teacher
 
-Questions:
+h4. Questions:
+
 * Who's here?
+
+Who needs help?
 * Who calls me?
 * Who did not try anything?
 * Who did not succeed?
+
 * Who works well?
 
 Events:
@@ -38,6 +42,7 @@ Events:
 * Heart beat
 * Help Me/Discard Me
 * Exo Switch
+* Exo Run
 
 h2. TODO
 
