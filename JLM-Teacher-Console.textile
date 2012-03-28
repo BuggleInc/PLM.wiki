@@ -7,23 +7,6 @@ The goal of this project is to give teachers the tools:
 
 At best, the teacher would be able to monitor a map of his classroom, pointing out the students blocked with the JLM.
 
-h2. Roadmap
-
-# Get a grip on Google App Engine, which will be used as the server side of our application, and look into the current JLM features to report students progress.
-# Our first step will be to store a log of the progress locally, on the student machine. We have to explore how we are going to handle the student-classroom (session?) link.
-** Look and save indicators to identify a student being blocked.
-# Then, we'll send the data to Google App Engine, store them and see how we can present this data to the teacher.
-# Implement a way for the student to request help from the teacher (help button).
-
-h2. Design
-
-!http://dl.dropbox.com/u/4629412/jlm%20console-v2.png(JLM Console design)!
-
-h2. Server at Google App Engine
-
-See documentation at [[http://code.google.com/appengine/]]
-See the server code at [[https://github.com/Amatsuyu/JLMServer]].
-
 h3. Requests from the teacher
 
 h4. Questions:
@@ -44,6 +27,15 @@ h4. Events:
 * Help Me/Discard Me
 * Exercise Switch
 * Exercise Run
+
+h2. Design
+
+!http://dl.dropbox.com/u/4629412/jlm%20console-v2.png(JLM Console design)!
+
+h2. Server at Google App Engine
+
+See documentation at [[http://code.google.com/appengine/]]
+See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 
 h2. TODO
 
