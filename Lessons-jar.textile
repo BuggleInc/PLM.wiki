@@ -3,6 +3,7 @@ h1. Loading a JAR with lessons into the JLM
 One of the goal of the project is to be able to store a separate set of lessons into a JAR file, and to load it into JLM, replacing the current session with the exercises loaded.
 This page will help to report the technical issues and solutions associated with that issue, and to create a documentation towards teachers, to allow them to create such a custom JAR.
 
+
 h2. JAR structure
 
 At this point, all JLM's lessons are stored in the *src.lessons* package. A special one seems to be the *lessons.chooser* package, which is a front page linking to all the other lessons available.
@@ -17,6 +18,7 @@ From there, we define the following elements as mandatory in the JAR package:
 *** A *LessonChooser.html* file, in which a link to each other lesson is written.
 ** *Each other lesson* package, structured as any other lesson (structure below).
 
+
 h2. Lessons files structure
 
 All lessons packages are structured in the same way (even the _chooser_), with each Exercise (or Lecture) having the following files:
@@ -24,6 +26,7 @@ All lessons packages are structured in the same way (even the _chooser_), with e
 * a *LectureName.html* file, describing the activity in the left panel of the JLM,
 * eventually, a *LectureName._locale_.html* file, being the translation of the file above (_locale_ in the short version, e.g. "LectureName.fr.html")
 * any other resources, e.g. an icon.
+
 
 h2. Technical: Loading the JAR into the JLM
 
@@ -36,5 +39,6 @@ Options considered at this point:
 * Defining the custom ClassLoader as being the general/default loader for the entire JLM, adding the ability to load a JAR at runtime on top of loading all the other classes.
 * Having the custom ClassLoader defined somewhere, to be used only when loading a JAR, alongside the default ClassLoader. This approach is risky, as the calls to the class loader aren't documented in the existing code, and might not be fully identified.
 ** Calls to the class loader currently spotted:
-pre. lesson = (Lesson) Class.forName(lessonName + ".Main").newInstance();
-pre. InputStream s = ExerciseTemplated.class.getResourceAsStream(resourceName);
+
+bc. (Game.java:93)     lesson = (Lesson) Class.forName(lessonName + ".Main").newInstance();
+(Reader.java:71)   InputStream s = ExerciseTemplated.class.getResourceAsStream(resourceName);
