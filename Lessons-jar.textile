@@ -1,0 +1,40 @@
+h1. Loading a JAR with lessons into the JLM
+
+One of the goal of the project is to be able to store a separate set of lessons into a JAR file, and to load it into JLM, replacing the current session with the exercises loaded.
+This page will help to report the technical issues and solutions associated with that issue, and to create a documentation towards teachers, to allow them to create such a custom JAR.
+
+h2. JAR structure
+
+At this point, all JLM's lessons are stored in the *src.lessons* package. A special one seems to be the *lessons.chooser* package, which is a front page linking to all the other lessons available.
+
+From there, we define the following elements as mandatory in the JAR package:
+(What YOU will have to change in your lessons are outline in *bold*)
+* The META-INF folder generated in any JAR
+* A root package giving the *unique name of the lessons set* (e.g. "top2012_lessons")
+** A lesson package named _chooser_, containing the following files:
+*** A Main class
+*** A LessonChooser class
+*** A *LessonChooser.html* file, in which a link to each other lesson is written.
+** *Each other lesson* package, structured as any other lesson (structure below).
+
+h2. Lessons files structure
+
+All lessons packages are structured in the same way (even the _chooser_), with each Exercise (or Lecture) having the following files:
+* a *LectureName.java* class, containing the java code defining a lesson,
+* a *LectureName.html* file, describing the activity in the left panel of the JLM,
+* eventually, a *LectureName._locale_.html* file, being the translation of the file above (_locale_ in the short version, e.g. "LectureName.fr.html")
+* any other resources, e.g. an icon.
+
+h2. Technical: Loading the JAR into the JLM
+
+Loading a JAR into a running Java program requires to define a custom ClassLoader, as the default ClassLoader doesn't allow to load new "classes locations" (here, a JAR) at runtime.
+→ [[http://stackoverflow.com/questions/194698/how-to-load-a-jar-file-at-runtime]]
+An URLClassLoader would allow to add a JAR into the program at runtime.
+
+Digging into the current code reveals that implementing such a loader might be troublesome, as the classes, the html and probably the other resources files aren't loaded in the same place, nor in the same way.
+Options considered at this point:
+* Defining the custom ClassLoader as being the general/default loader for the entire JLM, adding the ability to load a JAR at runtime on top of loading all the other classes.
+* Having the custom ClassLoader defined somewhere, to be used only when loading a JAR, alongside the default ClassLoader. This approach is risky, as the calls to the class loader aren't documented in the existing code, and might not be fully identified.
+** Calls to the class loader currently spotted:
+pre. lesson = (Lesson) Class.forName(lessonName + ".Main").newInstance();
+pre. InputStream s = ExerciseTemplated.class.getResourceAsStream(resourceName);
