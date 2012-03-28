@@ -40,9 +40,12 @@ See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 h2. TODO
 
 * Allow to deploy JLMServer to different GAE servers (see [[http://code.google.com/intl/en/appengine/docs/java/tools/uploadinganapp.html]])
-* Allow to load lessons from the server
+* Allow to prepare a course: select lessons and exercises and upload a jar file on the server
+* Allow to load lessons from a jar file on the server
 * Display results in a nice graph ([[http://codingbat.com/progress-graphs.html]])
 * Add passwords to administrate courses
 * Abstraction for the ServerSpy (GAE less intelligent)
 * Use JSON to send data to server
 * Send exercise source code to server
+* Leaderboard
+* support [[openbadges.org]] to reward students for finishing exercises/lessons
