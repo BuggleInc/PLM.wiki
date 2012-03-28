@@ -48,4 +48,4 @@ h2. TODO
 * Use JSON to send data to server
 * Send exercise source code to server
 * Leaderboard
-* support [[openbadges.org]] to reward students for finishing exercises/lessons
+* support [[http://openbadges.org]] to reward students for finishing exercises/lessons
