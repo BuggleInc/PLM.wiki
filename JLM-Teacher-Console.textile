@@ -40,7 +40,8 @@ See the server code at [[https://github.com/Amatsuyu/JLMServer]].
 h2. TODO
 
 * Allow to deploy JLMServer to different GAE servers (see [[http://code.google.com/intl/en/appengine/docs/java/tools/uploadinganapp.html]])
-* Allow to prepare a course: select lessons and exercises and upload a jar file on the server
+* Allow to prepare a course: select lessons and exercises and upload a JAR file on the server
+** Additionally, prepare and write documentation to create such a JAR → [[lessons JAR]]
 * Allow to load lessons from a jar file on the server
 * Display results in a nice graph ([[http://codingbat.com/progress-graphs.html]])
 * Add passwords to administrate courses
