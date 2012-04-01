@@ -17,18 +17,12 @@ Example: &lt;a href="jlm://lessons.welcome/BDR2"&gt;Switch directly to the BDR2 
 
 h2. JAR structure
 
-At this point, all JLM's lessons are stored in the *src.lessons* package. A special one seems to be the *lessons.chooser* package, which is a front page linking to all the other lessons available.
+At this point, all JLM's lessons are stored in the *src.lessons* package. When starting, JLM loads a specific lesson from the *lessons.chooser* package. It constitutes the front page linking to all the other lessons available. We envision to add a specific link to this page requesting to load a new lesson from a separate archive file when this feature is implemented.
 
-From there, we define the following elements as mandatory in the JAR package:
-(What YOU will have to change in your lessons are outline in *bold*)
-* The META-INF folder generated in any JAR
-* A root package giving the *unique name of the lessons set* (e.g. "top2012_lessons")
-** A lesson package named _chooser_, containing the following files:
-*** A Main class
-*** A LessonChooser class
-*** A *LessonChooser.html* file, in which a link to each other lesson is written.
-** *Each other lesson* package, structured as any other lesson (structure below).
-
+This external file will probably be a regular JAR file, with the following content:
+* The META-INF folder generated in any JAR. In particular, it should contain a specific attribute specifying the path to the lesson that can be found in the archive. This would be very similar to the Main-Class attribute that allows the JVM to select the class from which the main(String[] args) method will be used.
+* A lesson package named e.g. "top_2012". This name must be unique amongst all existing lessons because that name is used in the path to the data saved on pupils' machine.
+* Then, the lesson is similar to every other lesson (see below -- to be merged)
 
 h2. Lessons files structure
 
