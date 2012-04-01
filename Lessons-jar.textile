@@ -11,7 +11,9 @@ This section details a (crude) method to edit the existing lesson. It does not a
 
 The files you want to edit are the various .html spread under the lessons/ path. In particular, *lessons/chooser/LessonChooser.html* is the default opening page when the JLM starts. Note that if your environment is configured to use French instead of English, the file *lessons/chooser/LessonChooser.fr.html* is used instead. If you want to use French by default and still maintain only one file, simply rename lessons/chooser/LessonChooser.fr.html into lessons/chooser/LessonChooser.html and edit that file directly. It won't be possible to see your lesson in english, but you may not care.
 
-These files are almost classical HTML files, so you can use all the classical tags &lt;h12345&gt; for headers, &lt;b&gt; for bold, &lt;i&gt; for italics and so on. The main specificity concerns the links. You can add links (using the classical &lt;a&gt; tag) to jlm://TheLesson/TheExercise When the pupils click on such links, it automatically switch the interface to the specified exercice. If you omit the exercice, the first exercice of the lesson is used. The lessons' names are the package names (such as lessons.welcome) while the exercices' names are the class names (such as BDR2). Example: &lt;a href="jlm://lessons.welcome/BDR2"&gt;Switch directly to the BDR2 exercise of lesson welcome&lt;/a&gt; 
+These files are almost classical HTML files, so you can use all the classical tags &lt;h12345&gt; for headers, &lt;b&gt; for bold, &lt;i&gt; for italics and so on. The main specificity concerns the links. You can add links (using the classical &lt;a&gt; tag) to jlm://TheLesson/TheExercise When the pupils click on such links, it automatically switch the interface to the specified exercice. If you omit the exercice, the first exercice of the lesson is used. The lessons' names are the package names (such as lessons.welcome) while the exercices' names are the class names (such as BDR2). 
+
+Example: &lt;a href="jlm://lessons.welcome/BDR2"&gt;Switch directly to the BDR2 exercise of lesson welcome&lt;/a&gt; 
 
 h2. JAR structure
 
