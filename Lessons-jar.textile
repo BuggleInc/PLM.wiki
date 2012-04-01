@@ -15,23 +15,19 @@ These files are almost classical HTML files, so you can use all the classical ta
 
 Example: &lt;a href="jlm://lessons.welcome/BDR2"&gt;Switch directly to the BDR2 exercise of lesson welcome&lt;/a&gt; 
 
-h2. JAR structure
+h2. Structuring external JAR to contain extra lessons
 
-At this point, all JLM's lessons are stored in the *src.lessons* package. When starting, JLM loads a specific lesson from the *lessons.chooser* package. It constitutes the front page linking to all the other lessons available. We envision to add a specific link to this page requesting to load a new lesson from a separate archive file when this feature is implemented.
+For now, all JLM's lessons are stored in the *src.lessons* package. When starting, JLM loads a specific lesson from the *lessons.chooser* package. It constitutes the front page linking to all the other lessons available. We envision to add a specific link to this page requesting to load a new lesson from a separate archive file when this feature is implemented.
 
 This external file will probably be a regular JAR file, with the following content:
 * The META-INF folder generated in any JAR. In particular, it should contain a specific attribute specifying the path to the lesson that can be found in the archive. This would be very similar to the Main-Class attribute that allows the JVM to select the class from which the main(String[] args) method will be used.
 * A lesson package named e.g. "top_2012". This name must be unique amongst all existing lessons because that name is used in the path to the data saved on pupils' machine.
-* Then, the lesson is similar to every other lesson (see below -- to be merged)
-
-h2. Lessons files structure
-
-All lessons packages are structured in the same way (even the _chooser_), with each Exercise (or Lecture) having the following files:
-* a *LectureName.java* class, containing the java code defining a lesson,
-* a *LectureName.html* file, describing the activity in the left panel of the JLM,
-* eventually, a *LectureName._locale_.html* file, being the translation of the file above (_locale_ in the short version, e.g. "LectureName.fr.html")
-* any other resources, e.g. an icon.
-
+* Then, the lessons packaged as JAR file would have the same structure than any other lesson. Even the _chooser_ shares this structure.
+** *Main.java* instantiates the class Lesson. The only method is *loadExercises()*, in charge of calling the constructor of each Exercise or Lecture (an exercise were no question is asked to the students), and declaring the graph of dependencies between the exercises (used to construct the graph of the dependencies).
+** *Main.html* file, describing the lesson in the "About this lesson" help menu.
+** Optionally *Main._locale_.html*, being the translation of the file above (_locale_ in the short version, e.g. _Main.fr.html_). The localized file corresponding to the settings of the user machine is used in priority if it exists (_Main.de.html_ would be used by german-speaking users if existing).
+** Other resources (such as images and icons) can be added too, and referred to from the html files.
+* Finally, the lesson contains a set of exercices, all sharing the same organization too. This organization is detailed here [[How-to-add-an-exercise]] (link to the page on main trunk in case this very project fork is not synched yet [[https://github.com/oster/JLM/wiki/How-to-add-an-exercise]]).
 
 h2. Technical: Loading the JAR into the JLM
 
