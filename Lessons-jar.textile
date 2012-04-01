@@ -25,7 +25,7 @@ This external file will probably be a regular JAR file, with the following conte
 * Then, the lessons packaged as JAR file would have the same structure than any other lesson. Even the _chooser_ shares this structure.
 ** *Main.java* instantiates the class Lesson. The only method is *loadExercises()*, in charge of calling the constructor of each Exercise or Lecture (an exercise were no question is asked to the students), and declaring the graph of dependencies between the exercises (used to construct the graph of the dependencies).
 ** *Main.html* file, describing the lesson in the "About this lesson" help menu.
-** Optionally *Main._locale_.html*, being the translation of the file above (_locale_ in the short version, e.g. _Main.fr.html_). The localized file corresponding to the settings of the user machine is used in priority if it exists (_Main.de.html_ would be used by german-speaking users if existing).
+** Optionally *Main._locale_.html*, being the translation of the file above (_locale_ in the short version, e.g. _Main.fr.html_ ). The localized file corresponding to the settings of the user machine is used in priority if it exists ( _Main.de.html_ would be used by german-speaking users if existing).
 ** Other resources (such as images and icons) can be added too, and referred to from the html files.
 * Finally, the lesson contains a set of exercices, all sharing the same organization too. This organization is detailed here [[How-to-add-an-exercise]] (link to the page on main trunk in case this very project fork is not synched yet [[https://github.com/oster/JLM/wiki/How-to-add-an-exercise]]).
 
