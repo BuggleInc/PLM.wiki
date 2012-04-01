@@ -6,3 +6,4 @@ Existing pages:
 
 * [[JLM hacker documentation]]
 * [[JLM Teacher Console]]
+* [[How to]]
