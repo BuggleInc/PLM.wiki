@@ -35,12 +35,27 @@ Definition of the JLM Server different requests, sent in JSON
 * exoname = exo name
 * exolang = exo language
 
-## TeacherServlet (/teacher)
+## CourseServlet (/course)
+
+### Get all course ids
 
 ## AlertServlet (/alert)
 
-## CourseServlet (/course)
+## TeacherServlet (/teacher)
 
 ### Create a new course
 
 * action = new
+* course = course id
+* password = course password (for the students)
+* teacher_password = course teacher password (to administrate courses)
+
+### Download updated courses data
+
+* action = refresh
+
+### Delete a course
+
+* action = remove
+* course = course id
+* password = teacher password
