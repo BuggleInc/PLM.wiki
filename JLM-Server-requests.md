@@ -37,7 +37,9 @@ The user changed of exercise:
 
 ### CourseServlet (/course)
 
-Get all course ids
+Get all courses ids:
+
+* action = allids
 
 ### AlertServlet (/alert)
 
