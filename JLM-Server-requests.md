@@ -29,7 +29,7 @@ Definition of the JLM Server different requests, sent in JSON
 
 ### The user changed of exercise
 
-* action = switched
+* action = switch
 * username = username
 * course = course id
 * exoname = exo name
