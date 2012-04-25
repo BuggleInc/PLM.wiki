@@ -12,6 +12,13 @@ Definition of the JLM Server different requests, sent in JSON
 * totaltests = total number of tests
 * action = executed
 
+### The user launched JLM
+
+* username = username
+* action = join
+
+### The user is still on the code
+
 ## TeacherServlet (/teacher)
 
 ## AlertServlet (/alert)
