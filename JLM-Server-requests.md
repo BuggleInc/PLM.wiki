@@ -17,7 +17,23 @@ Definition of the JLM Server different requests, sent in JSON
 * username = username
 * action = join
 
-### The user is still on the code
+### The user is still working in JLM (every 60 seconds)
+
+* username = username
+* action = heartbeat
+
+### The user exited JLM
+
+* username = username
+* action = leave
+
+### The user changed of exercise
+
+* username = username
+* course = course id
+* exoname = exo name
+* exolang = exo language
+* action = switched
 
 ## TeacherServlet (/teacher)
 
