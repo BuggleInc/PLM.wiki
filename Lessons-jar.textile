@@ -49,3 +49,4 @@ bc. (Game.java:93)     lesson = (Lesson) Class.forName(lessonName + ".Main").new
 h3. References / Resources
 
 * [[http://techblug.wordpress.com/2012/03/17/classloader-tips/]]
+* [[http://www.velocityreviews.com/forums/t517526-jars-inside-a-jar-custom-classloader.html]]
