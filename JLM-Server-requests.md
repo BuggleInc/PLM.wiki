@@ -11,6 +11,7 @@ Definition of the JLM Server different requests, sent in JSON
 * exoname = exo name
 * exolang = exo language
 * passedtests = number of passed tests
+* source = source code of the exercise
 * totaltests = total number of tests
 
 ### Response
