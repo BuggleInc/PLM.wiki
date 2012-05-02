@@ -4,7 +4,7 @@ Definition of the JLM Server different requests, sent in JSON
 
 ## The user executed an exercise:
 
-### Demand
+### Request
 * action = executed
 * username = username
 * course = course id
@@ -14,85 +14,87 @@ Definition of the JLM Server different requests, sent in JSON
 * source = source code of the exercise
 * totaltests = total number of tests
 
-### Response
-* true/false
+### Answer
+* Boolean (false on unexplained error on server side only)
 
 ## The user launched JLM:
 
-### Demand
+### Request
 * action = join
 * username = username
 
-### Response
-* true/false
+### Answer
+* Boolean (false on unexplained error on server side only)
 
 ## The user is still working in JLM (every 60 seconds):
 
-### Demand
+### Request
 * action = heartbeat
 * username = username
 
-### Response
-* true/false
+### Answer
+* Boolean (false on unexplained error on server side only)
 
 ## The user exited JLM:
 
-### Demand
+### Request
 * action = leave
 * username = username
 
-### Response
-* true/false
+### Answer
+* Boolean (false on unexplained error on server side only)
 
 ## The user changed of exercise:
 
-### Demand
+### Request
 * action = switch
 * username = username
 * course = course id
 * exoname = exo name
 * exolang = exo language
 
-### Response
-* true/false
+### Answer
+* Boolean (false on unexplained error on server side only)
 
 # CourseServlet (/course)
 
-## Get all courses ids:
+## Get the list of all existing courses:
 
-### Demand
+### Request
 * action = allids
 
-### Response
+### Answer
 * Array String = ids
 
 # AlertServlet (/alert)
 
-### Demand
-//TODO
+Issued when the student clics on the "request help from the teacher" button. Not sure of how to deal with this one. This can either be pushed onto the teacher console from the server, or the teacher can pull the list of students requesting for help every X seconds. The second solution is certainly easier to implement, and it may be that the first one is impossible to implement using only free instances of google app engine.
 
-### Response
-//TODO
+### Request / Answer : TODO
 
 # TeacherServlet (/teacher)
 
 ## Create a new course:
 
-### Demand
+### Request
 * action = new
 * course = course id
 * password = course password (for the students)
 * teacher_password = course teacher password (to administrate courses)
 
-### Response
+### Answer
 * true/false
 
 ## Download updated courses data:
 
-### Demand
+This is how the teacher requests for information to the server to detect the students needing some attention. This selection involves some intelligence on the filtering that can be done either on the server ("tell me who I should see now"), or on the teacher's console ("gime all the data and let me determine who needs me"). The second one induces some extra communication load, while the first one is more binded to Google App Engine since we need to execute some code on the server.
+
+A good compromise would be an intermediate solution where redundant or less relevant information is removed (such as the source code given by the students). But trying to replace the teacher expertise with a prototypical expert system seems dangerous.
+
+### Request
 * action = refresh
 
-### Response
+### Answer
 * Array 1 String = 
 * Array 2 String = 
 * Array 3 String = 
@@ -100,10 +102,10 @@ Definition of the JLM Server different requests, sent in JSON
 
 ## Delete a course:
 
-### Demand
+### Request
 * action = remove
 * course = course id
 * password = teacher password
 
-### Response
-* true/false
+### Answer
+* Boolean (false on unexplained error on server side only)
