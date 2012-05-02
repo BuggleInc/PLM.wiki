@@ -61,7 +61,9 @@ Definition of the JLM Server different requests, sent in JSON
 
 ### Demand
 * action = allids
-=> Response : Array String = ids
+
+### Response
+* Array String = ids
 
 # AlertServlet (/alert)
 
