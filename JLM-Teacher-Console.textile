@@ -36,6 +36,7 @@ h2. Server on Google App Engine
 
 See documentation at [[http://code.google.com/appengine/]]
 See the server code at [[https://github.com/Amatsuyu/JLMServer]].
+Requests format is detailed at [[JLM Server requests]]
 
 h2. TODO
 
@@ -44,6 +45,5 @@ h2. TODO
 ** Additionally, prepare and write documentation to create such a JAR → [[lessons JAR]]
 * Allow to load lessons from a jar file on the server
 * Display results in a nice graph ([[http://codingbat.com/progress-graphs.html]])
-* Send exercise source code to server when an exercise is executed
 * Leaderboard
 * Support [[http://openbadges.org]] to reward students for finishing exercises/lessons
