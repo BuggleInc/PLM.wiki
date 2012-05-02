@@ -1,8 +1,9 @@
 Definition of the JLM Server different requests, sent in JSON
 
-## StudentServlet (/student)
+# StudentServlet (/student)
 
-The user executed an exercise:
+## The user executed an exercise:
+
 ### Demand
 * action = executed
 * username = username
@@ -15,7 +16,7 @@ The user executed an exercise:
 ### Response
 * true/false
 
-The user launched JLM:
+## The user launched JLM:
 
 ### Demand
 * action = join
@@ -24,7 +25,7 @@ The user launched JLM:
 ### Response
 * true/false
 
-The user is still working in JLM (every 60 seconds):
+## The user is still working in JLM (every 60 seconds):
 
 ### Demand
 * action = heartbeat
@@ -33,7 +34,7 @@ The user is still working in JLM (every 60 seconds):
 ### Response
 * true/false
 
-The user exited JLM:
+## The user exited JLM:
 
 ### Demand
 * action = leave
@@ -42,7 +43,7 @@ The user exited JLM:
 ### Response
 * true/false
 
-The user changed of exercise:
+## The user changed of exercise:
 
 ### Demand
 * action = switch
@@ -54,15 +55,15 @@ The user changed of exercise:
 ### Response
 * true/false
 
-## CourseServlet (/course)
+# CourseServlet (/course)
 
-Get all courses ids:
+## Get all courses ids:
 
 ### Demand
 * action = allids
 => Response : Array String = ids
 
-## AlertServlet (/alert)
+# AlertServlet (/alert)
 
 ### Demand
 //TODO
@@ -70,9 +71,9 @@ Get all courses ids:
 ### Response
 //TODO
 
-## TeacherServlet (/teacher)
+# TeacherServlet (/teacher)
 
-Create a new course:
+## Create a new course:
 
 ### Demand
 * action = new
@@ -83,7 +84,7 @@ Create a new course:
 ### Response
 * true/false
 
-Download updated courses data:
+## Download updated courses data:
 
 ### Demand
 * action = refresh
@@ -94,7 +95,7 @@ Download updated courses data:
 * Array 3 String = 
 * Array 4 String = 
 
-Delete a course:
+## Delete a course:
 
 ### Demand
 * action = remove
