@@ -1,10 +1,9 @@
 Definition of the JLM Server different requests, sent in JSON
 
-### StudentServlet (/student)
+## StudentServlet (/student)
 
 The user executed an exercise:
-
-## Demand
+### Demand
 * action = executed
 * username = username
 * course = course id
@@ -12,76 +11,76 @@ The user executed an exercise:
 * exolang = exo language
 * passedtests = number of passed tests
 * totaltests = total number of tests
-## Response
+### Response
 * true/false
 
 The user launched JLM:
 
-## Demand
+### Demand
 * action = join
 * username = username
-## Response
+### Response
 * true/false
 
 The user is still working in JLM (every 60 seconds):
 
-## Demand
+### Demand
 * action = heartbeat
 * username = username
-## Response
+### Response
 * true/false
 
 The user exited JLM:
 
-## Demand
+### Demand
 * action = leave
 * username = username
-## Response
+### Response
 * true/false
 
 The user changed of exercise:
 
-## Demand
+### Demand
 * action = switch
 * username = username
 * course = course id
 * exoname = exo name
 * exolang = exo language
-## Response
+### Response
 * true/false
 
-### CourseServlet (/course)
+## CourseServlet (/course)
 
 Get all courses ids:
 
-## Demand
+### Demand
 * action = allids
 => Response : Array String = ids
 
-### AlertServlet (/alert)
+## AlertServlet (/alert)
 
-## Demand
+### Demand
 //TODO
-## Response
+### Response
 //TODO
 
-### TeacherServlet (/teacher)
+## TeacherServlet (/teacher)
 
 Create a new course:
 
-## Demand
+### Demand
 * action = new
 * course = course id
 * password = course password (for the students)
 * teacher_password = course teacher password (to administrate courses)
-## Response
+### Response
 * true/false
 
 Download updated courses data:
 
-## Demand
+### Demand
 * action = refresh
-## Response
+### Response
 * Array 1 String = 
 * Array 2 String = 
 * Array 3 String = 
@@ -89,9 +88,9 @@ Download updated courses data:
 
 Delete a course:
 
-## Demand
+### Demand
 * action = remove
 * course = course id
 * password = teacher password
-## Response
+### Response
 * true/false
