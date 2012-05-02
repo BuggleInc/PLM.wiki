@@ -43,3 +43,6 @@ Options considered at this point:
 
 bc. (Game.java:93)     lesson = (Lesson) Class.forName(lessonName + ".Main").newInstance();
 (Reader.java:71)   InputStream s = ExerciseTemplated.class.getResourceAsStream(resourceName);
+
+h3. References / Resources
+http://techblug.wordpress.com/2012/03/17/classloader-tips/
