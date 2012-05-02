@@ -11,6 +11,7 @@ The user executed an exercise:
 * exolang = exo language
 * passedtests = number of passed tests
 * totaltests = total number of tests
+
 ### Response
 * true/false
 
@@ -19,6 +20,7 @@ The user launched JLM:
 ### Demand
 * action = join
 * username = username
+
 ### Response
 * true/false
 
@@ -27,6 +29,7 @@ The user is still working in JLM (every 60 seconds):
 ### Demand
 * action = heartbeat
 * username = username
+
 ### Response
 * true/false
 
@@ -35,6 +38,7 @@ The user exited JLM:
 ### Demand
 * action = leave
 * username = username
+
 ### Response
 * true/false
 
@@ -46,6 +50,7 @@ The user changed of exercise:
 * course = course id
 * exoname = exo name
 * exolang = exo language
+
 ### Response
 * true/false
 
@@ -61,6 +66,7 @@ Get all courses ids:
 
 ### Demand
 //TODO
+
 ### Response
 //TODO
 
@@ -73,6 +79,7 @@ Create a new course:
 * course = course id
 * password = course password (for the students)
 * teacher_password = course teacher password (to administrate courses)
+
 ### Response
 * true/false
 
@@ -80,6 +87,7 @@ Download updated courses data:
 
 ### Demand
 * action = refresh
+
 ### Response
 * Array 1 String = 
 * Array 2 String = 
@@ -92,5 +100,6 @@ Delete a course:
 * action = remove
 * course = course id
 * password = teacher password
+
 ### Response
 * true/false
