@@ -44,6 +44,7 @@ h2. TODO
 * Allow to prepare a course: select lessons and exercises and upload a JAR file on the server
 ** Additionally, prepare and write documentation to create such a JAR → [[lessons JAR]]
 * Allow to load lessons from a jar file on the server
+* Allow the teacher to download all students data, or only those answering a question
 * Display results in a nice graph ([[http://codingbat.com/progress-graphs.html]])
 * Leaderboard
 * Support [[http://openbadges.org]] to reward students for finishing exercises/lessons
