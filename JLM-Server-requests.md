@@ -1,6 +1,8 @@
 Definition of the JLM Server different requests, sent in JSON
 
-Answer : Contains the different states of answers returned by the server
+### Answer
+
+## Contains the different states of answers returned by the server
 * ALL_IS_FINE : All is working fine :-)
 * WRONG_PASSWORD : The password for the course is wrong.
 * WRONG_TEACHER_PASSWORD : The password of the teacher for the course is wrong.
