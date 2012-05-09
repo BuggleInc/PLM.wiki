@@ -72,6 +72,10 @@ Issued when the student clics on the "request help from the teacher" button. The
 
 ### Request
 * action = help
+* username = username
+* course = course id
+* password = course password
+* status = Boolean for the status of the help request
 
 ### Answer
 * Boolean (false on unexplained error on server side only)
