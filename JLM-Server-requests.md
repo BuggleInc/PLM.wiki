@@ -25,7 +25,7 @@ Definition of the JLM Server different requests, sent in JSON
 * totaltests = total number of tests
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 ## The user joined a module:
 
@@ -36,7 +36,7 @@ Definition of the JLM Server different requests, sent in JSON
 * password = course passord
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 ## The user is still working in JLM (every 60 seconds):
 
@@ -47,7 +47,7 @@ Definition of the JLM Server different requests, sent in JSON
 * password = course passord
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 ## The user exited JLM or changed current module:
 
@@ -58,7 +58,7 @@ Definition of the JLM Server different requests, sent in JSON
 * password = course passord
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 ## The user changed of exercise:
 
@@ -71,7 +71,7 @@ Definition of the JLM Server different requests, sent in JSON
 * exolang = exo language
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 ## Help request to the teacher
 
@@ -85,7 +85,7 @@ Issued when the student clicks on the "request help from the teacher" button. Th
 * status = true if the student is still requesting help, false if he cancelled the request
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 # CourseServlet (/course)
 
@@ -108,7 +108,7 @@ Issued when the student clicks on the "request help from the teacher" button. Th
 * teacher_password = course teacher password (to administrate courses)
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
 
 ## Download updated courses data:
 
@@ -135,4 +135,4 @@ A good compromise would be an intermediate solution where redundant or less rele
 * teacher_password = teacher password
 
 ### Answer
-* Answer (define at the top)
+* Answer (defined at the top)
