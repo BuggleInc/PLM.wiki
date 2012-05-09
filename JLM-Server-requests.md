@@ -1,5 +1,12 @@
 Definition of the JLM Server different requests, sent in JSON
 
+Answer : Contains the different states of answers returned by the server
+* ALL_IS_FINE : All is working fine :-)
+* WRONG_PASSWORD : The password for the course is wrong.
+* WRONG_TEACHER_PASSWORD : The password of the teacher for the course is wrong.
+* COURSE_NAME_ALREADY_USED : This name is already taken by another course.
+* DATA_NOT_IN_DATABASE : This data/object is not in the database.
+
 # StudentServlet (/student)
 
 ## The user executed an exercise:
@@ -16,7 +23,7 @@ Definition of the JLM Server different requests, sent in JSON
 * totaltests = total number of tests
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
 
 ## The user joined a module:
 
@@ -27,7 +34,7 @@ Definition of the JLM Server different requests, sent in JSON
 * password = course passord
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
 
 ## The user is still working in JLM (every 60 seconds):
 
@@ -38,7 +45,7 @@ Definition of the JLM Server different requests, sent in JSON
 * password = course passord
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
 
 ## The user exited JLM or changed current module:
 
@@ -49,7 +56,7 @@ Definition of the JLM Server different requests, sent in JSON
 * password = course passord
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
 
 ## The user changed of exercise:
 
@@ -62,7 +69,7 @@ Definition of the JLM Server different requests, sent in JSON
 * exolang = exo language
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
 
 ## Help request to the teacher
 
@@ -76,7 +83,7 @@ Issued when the student clicks on the "request help from the teacher" button. Th
 * status = true if the student is still requesting help, false if he cancelled the request
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
 
 # CourseServlet (/course)
 
@@ -99,8 +106,7 @@ Issued when the student clicks on the "request help from the teacher" button. Th
 * teacher_password = course teacher password (to administrate courses)
 
 ### Answer
-* Boolean (false on 
-unexplained error on server side only)
+* Answer (define at the top)
 
 ## Download updated courses data:
 
@@ -127,4 +133,4 @@ A good compromise would be an intermediate solution where redundant or less rele
 * teacher_password = teacher password
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Answer (define at the top)
