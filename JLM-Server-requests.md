@@ -1,6 +1,6 @@
 Definition of the JLM Server different requests, sent in JSON
 
-### Answer
+# Answer
 
 ## Contains the different states of answers returned by the server
 * ALL_IS_FINE : All is working fine :-)
