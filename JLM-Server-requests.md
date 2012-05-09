@@ -66,11 +66,15 @@ Definition of the JLM Server different requests, sent in JSON
 ### Answer
 * Array String = ids
 
-# AlertServlet (/alert)
+# HelpServlet (/help)
 
-Issued when the student clics on the "request help from the teacher" button. Not sure of how to deal with this one. This can either be pushed onto the teacher console from the server, or the teacher can pull the list of students requesting for help every X seconds. The second solution is certainly easier to implement, and it may be that the first one is impossible to implement using only free instances of google app engine.
+Issued when the student clics on the "request help from the teacher" button. The teacher pull the list of students requesting for help every X seconds.
 
-### Request / Answer : TODO
+### Request
+* action = help
+
+### Answer
+* Boolean (false on unexplained error on server side only)
 
 # TeacherServlet (/teacher)
 
@@ -83,7 +87,7 @@ Issued when the student clics on the "request help from the teacher" button. Not
 * teacher_password = course teacher password (to administrate courses)
 
 ### Answer
-* true/false
+* Boolean (false on unexplained error on server side only)
 
 ## Download updated courses data:
 
