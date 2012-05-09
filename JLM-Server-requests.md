@@ -8,6 +8,7 @@ Definition of the JLM Server different requests, sent in JSON
 * action = executed
 * username = username
 * course = course id
+* password = course password
 * exoname = exo name
 * exolang = exo language
 * passedtests = number of passed tests
@@ -17,11 +18,13 @@ Definition of the JLM Server different requests, sent in JSON
 ### Answer
 * Boolean (false on unexplained error on server side only)
 
-## The user launched JLM:
+## The user joined a module:
 
 ### Request
 * action = join
 * username = username
+* course = course id
+* password = course passord
 
 ### Answer
 * Boolean (false on unexplained error on server side only)
@@ -31,15 +34,19 @@ Definition of the JLM Server different requests, sent in JSON
 ### Request
 * action = heartbeat
 * username = username
+* course = course id
+* password = course passord
 
 ### Answer
 * Boolean (false on unexplained error on server side only)
 
-## The user exited JLM:
+## The user exited JLM or changed current module:
 
 ### Request
 * action = leave
 * username = username
+* course = course id
+* password = course passord
 
 ### Answer
 * Boolean (false on unexplained error on server side only)
@@ -50,8 +57,23 @@ Definition of the JLM Server different requests, sent in JSON
 * action = switch
 * username = username
 * course = course id
+* password = course passord
 * exoname = exo name
 * exolang = exo language
+
+### Answer
+* Boolean (false on unexplained error on server side only)
+
+## Help request to the teacher
+
+Issued when the student clicks on the "request help from the teacher" button. The teacher pull the list of students requesting for help every X seconds.
+
+### Request
+* action = help
+* username = username
+* course = course id
+* password = course password
+* status = true if the student is still requesting help, false if he cancelled the request
 
 ### Answer
 * Boolean (false on unexplained error on server side only)
@@ -66,20 +88,6 @@ Definition of the JLM Server different requests, sent in JSON
 ### Answer
 * Array String = ids
 
-# HelpServlet (/help)
-
-Issued when the student clics on the "request help from the teacher" button. The teacher pull the list of students requesting for help every X seconds.
-
-### Request
-* action = help
-* username = username
-* course = course id
-* password = course password
-* status = Boolean for the status of the help request
-
-### Answer
-* Boolean (false on unexplained error on server side only)
-
 # TeacherServlet (/teacher)
 
 ## Create a new course:
@@ -91,7 +99,8 @@ Issued when the student clics on the "request help from the teacher" button. The
 * teacher_password = course teacher password (to administrate courses)
 
 ### Answer
-* Boolean (false on unexplained error on server side only)
+* Boolean (false on 
+unexplained error on server side only)
 
 ## Download updated courses data:
 
@@ -101,6 +110,8 @@ A good compromise would be an intermediate solution where redundant or less rele
 
 ### Request
 * action = refresh
+* course = course id
+* teacher_password = course password
 
 ### Answer
 * Array 1 String = 
@@ -113,7 +124,7 @@ A good compromise would be an intermediate solution where redundant or less rele
 ### Request
 * action = remove
 * course = course id
-* password = teacher password
+* teacher_password = teacher password
 
 ### Answer
 * Boolean (false on unexplained error on server side only)
