@@ -1,0 +1,60 @@
+1. Create a new package in _lessons_
+
+2. Create a Main class extending _Lesson_ and a MyExercise class extending ExerciseTemplated.
+```
+public class MyExercise extends ExerciseTemplated {
+
+	public MyExercise(Lesson lesson) {  
+		super(lesson);
+	}  
+}
+```
+```
+public class Main extends Lesson {
+
+	@Override
+	protected void loadExercises() {
+		addExercise(new MyExercise(this));
+	}
+
+}
+```
+3. Edit a HTML description for your lesson : myLesson.html
+
+4. Add the lesson to the JLM: edit the _lessons.chooser.LessonChooser.html_ file and add a link to the lesson you've just created.
+```
+<li> <a href="lesson://lessons.myPackage"> Name your lesson </a> Description of whatever your lesson is supposed to teach </li>
+```
+
+**Note:** You may also package your lesson in a separate JAR. See the next section for the requirements and procedure.
+
+
+h2. Ship your lesson in a JAR
+
+The JLM allows users to load a custom lesson JAR from the lesson chooser. Instead of adding a new entry in the chooser, you can also package your lesson in such a JAR package, and give it to your students with the JLM.
+
+
+h3. Requirements
+
+The only requirement to create such a JAR is adding a line to the Manifest file, indicating what is the name of the lesson package you're shipping in the JAR. The attribute to add to the Manifest is the following:
+```LessonPackage: *yourPackageName*```
+
+Once generated, your JAR should have the following structure:
+* META-INF/
+** MANIFEST.MF (with the _LessonPackage_ attribute)
+* lessons/
+** *yourPackageName*/
+*** Main.java
+*** _all of your lesson files_
+
+h3. Procedure with Eclipse
+
+If you have created your lesson inside of the Eclipse IDE, you should be able to export it as a JAR pretty easily.
+
+# First, create a Manifest file in your project, so you can use it for the JAR. It must contain at least the _LessonPackage_ attribute, as described above.
+# Then, right-click on your lesson package, and select "Export…". In the popup, select "JAR file", and validate.
+# Your package should be selected in the resources frame. Input the file destination for your JAR, and check the options.
+# On the last screen, choose the option "Use existing manifest from workspace", and select the Manifest you've created before.
+# Create the JAR!
+
+You should now have a package ready to be loaded into the JLM, using the appropriate link in the lesson chooser.
