@@ -68,3 +68,4 @@ h3. References / Resources
 
 *Reflection:*
 * [[http://stackoverflow.com/questions/1010919/adding-files-to-java-classpath-at-runtime]]
+* [[http://www.ibm.com/developerworks/library/j-dyn0603/]]
