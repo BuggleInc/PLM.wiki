@@ -14,7 +14,7 @@ Again, I guess that this way of doing things will change at some point, but you 
 
 ## Getting the translations to work
 
-To translate the exercises and lessons, we use [[http://po4a.alioth.debian.org/][PO4A]] project (PO for anything), which was designed to ease the maintainance of documentation translations. 
+To translate the exercises and lessons, we use [po4a](http://po4a.alioth.debian.org/) project (PO for anything), which was designed to ease the maintainance of documentation translations. 
 
 ### installing po4a
 
