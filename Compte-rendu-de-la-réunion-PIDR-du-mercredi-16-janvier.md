@@ -3,14 +3,19 @@ Bonjour,
 Voici le compte rendu de ce qui a été dit lors de la première réunion PIDR :
 
 Nous avons relu le sujet et nous avons énuméré les 3 points principaux à traiter pour la fin du projet :
+
 1. Mode édition
+
 2. Canal permettant de communiquer
+
 3. Détection des élèves en difficulté
+
 Tous ces modules doivent faire partie de l'application existante afin de faciliter la programmation et la maintenance ainsi que d'éviter la redondance d'information/code.
 
 Au vu de la taille du projet assez conséquente, Gérald Oster nous a conseillé de nous pencher d'abord sur le 1er point qui est la partie la plus conséquente et la plus utile pour un usage futur de la JLM (les autres parties seront également traités mais dans un second temps).
 
 Détails des trois points mentionnées ci-dessus :
+
 **Mode édition :**
 Il a pour objectif d'aider les enseignants dans l'ajout et l'édition de nouveaux exercices dans un univers déjà existant. Ce module permettra dans un premier temps d'éditer les énoncés des exercices (avec une mise en forme du style wiki), de mettre en place des exercices (code source, compilation du code, résultat à obtenir, ...), et l'exportation des exercices sous forme de package sur un serveur, permettant de faire des mises à jour depuis la JLM, et ainsi éviter des compilations à chaque édition.
 
