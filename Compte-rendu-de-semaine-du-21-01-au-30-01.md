@@ -5,7 +5,7 @@
 
 ## Objectifs à court terme
 
-- implémenter dans dans la JLM le projet
+- implémenter le wiki dans la JLM
 - Décomposer la création d'exercice en plusieurs parties afin de pouvoir l'automatiser directement à partir de java
 
 ## Interrogations
