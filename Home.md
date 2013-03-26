@@ -1,13 +1,10 @@
-Welcome to the JLM wiki!
+Welcome to the JLM wiki! 
 
-The JLM documentation is ways too sparse for now, and if you feel like
-documenting what you understood so far is more than welcome. Do not
-fear saying stupidities, it's always easier for us to fix what you
-write than writing from scratch.
+We hope that you will find the information you find here, and that you will contribute the missing ones :) Don't forget: this is a wiki, so YOU can contribute to the documentation, too. And documentation is like sex: when it's good, it's veeery good. And when not, it's always better than nothing.
+
+You will notice that there is almost no documentation dedicated to the users on these pages. This is because we strive to include this documentation in the tool itself instead, and the rare pages that are here should probably be included in the embedded documentation.
 
 ## User documentation
-There is almost no external documentation in dedicated to the users, as most of it is included in the tool itself.
-
 * [[Keyboard shortcuts]] a very short page describing the shortcuts
   available from the UI. 
 
