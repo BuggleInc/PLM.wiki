@@ -1,6 +1,10 @@
-This document explains how to adapt the lesson and exercices running
+This document explains how to adapt the lesson and exercises running
 on top of JLM. It assumes that you already did most of the exercises
-in the JLM itself to learn how it works.
+in the JLM itself to learn how it works. In the following, you will learn:
+
+* How to create a new lesson
+* How to add an exercise to an existing lesson
+* How to ship a lesson, within JLM or as an external jar file 
 
 ## Adding a new lesson in the source code
 
@@ -65,7 +69,8 @@ The text describing the objectives will be taken from an html file,
 and the demo code will be used directly to template the student code
 and to compute the winning condition. Here is how to do so:
 
-1. Create an exercice class extending _ExerciseTemplated_. 
+### Creating an exercise class
+This class must extend _ExerciseTemplated_. 
 ```
 public class MyExercise extends ExerciseTemplated {
 
@@ -119,6 +124,7 @@ public class MyExercise extends ExerciseTemplated {
 
 * If you want to load a text file instead, simply use _loadMap()_
   instead of creating the world manually:
+
 ```
 public class MyExercise extends ExerciseTemplated {
 
@@ -134,9 +140,11 @@ public class MyExercise extends ExerciseTemplated {
 }
 ```
 
-2. Create an entity class extending the entities of your universe,
-   named MyExerciseEntity. If you don't use the right name, JLM won't
-   find it and probably complain.
+### Create an entity class
+
+This class must extend the entities of your universe (eg _BuggleEntity_) 
+and be named _MyExerciseEntity_. If you don't use the right name, JLM won't
+find it and will probably complain.
    
 This is used to provide the demo code, to compute the final objective
 state, and to template the student code. This last element is because
@@ -185,7 +193,8 @@ public class MyExerciseEntity extends jlm.universe.bugglequest.SimpleBuggle {
 }
 ```
 
-3. Make sure that your lesson knows about the new exercise.
+### Registering your exercise in the lesson
+You then want to make sure that your lesson knows about the new exercise.
 
 This is done by calling _addExercise()_ in the _loadExercises()_ of
 your lesson class. If you want to build a chain of exercises, there is
@@ -216,13 +225,16 @@ protected void loadExercises() {
 }
 ```
 
-4. Add a HTML description file _MyExercice.html_. This should be done
-   in english if you want to get it merged back into the JLM project,
-   but there is no obligation to merge it. You are perfectly free to
-   develop lessons for your own usage if you don't feel like
-   contributing back to the project, in which cas you are naturally
-   free to use the language of your choice.
+### Write the textual description
+
+This is done by writting an HTML description file _MyExercice.html_. 
+This should be done
+in english if you want to get it merged back into the JLM project,
+but there is no obligation to merge it. You are perfectly free to
+develop lessons for your own usage if you don't feel like
+contributing back to the project, in which cas you are naturally
+free to use the language of your choice.
    
-   List this file in the _po4a.conf_ configuration file so that it
-   becomes translatable, and use po4a to translate it to other
-   languages (see also [[JLM-Hacker-documentation]]).
+Then, list this file in the _po4a.conf_ configuration file so that it
+becomes translatable, and use po4a to translate it to other
+languages (see also [[JLM-Hacker-documentation]]).
