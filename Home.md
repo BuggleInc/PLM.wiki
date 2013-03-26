@@ -1,17 +1,30 @@
 Welcome to the JLM wiki!
 
-The JLM documentation is ways too sparse for now, and if you feel like documenting what you understood so far is more than welcome. Do not fear saying stupidities, it's always easier for us to fix what you write than writing from scratch.
+The JLM documentation is ways too sparse for now, and if you feel like
+documenting what you understood so far is more than welcome. Do not
+fear saying stupidities, it's always easier for us to fix what you
+write than writing from scratch.
 
-Existing HOWTOs:
-* [[Creating a lesson|How to create a lesson]]
-* [[Creating an exercise|How to add an exercise]]
-* [[Distributing a lesson|How to ship a lesson]]
+User documentation
+* [[Keyboard shortcuts]] a very short page describing the shortcuts
+  available from the UI. There is almost no external documentation in
+  dedicated to the users, as most of it is included in the tool itself.
 
-Planned HOWTOs:
-* Creating a new kind of world
+Teacher documentation
+* [[Adapting the content|Teacher documentation adapting the content]].
+  This explains how to create a new lesson, how to populate it with
+  exercises and how to package it and ship it to the pupils.
+* [[JLM Teacher Console]]. This explains how to leverage the JLM
+  console to spot students having difficulties and needing your
+  guidance, prepare a batch of exercises to be done during a class
+  session, and then to review the class results after the session.
 
-Other pages:
+Author documentation
+* Creating a new kind of world (planned)
 
+Internal documentation:
 * [[JLM hacker documentation]]
-* [[JLM Teacher Console]]
-
+* [[Lessons jar]]: working documentation on the mechanism allowing to
+  load a lesson from a JAR file.
+* [[JLM Server requests]]: Description of all existing messages that
+  the JLM and the server module may exchange.
