@@ -17,6 +17,8 @@ Example: &lt;a href="jlm://lessons.welcome/BDR2"&gt;Switch directly to the BDR2 
 
 h2. Structuring external JAR to contain extra lessons
 
+→ *See the [[How to ship a lesson]] page for the implemented structure*
+
 For now, all JLM's lessons are stored in the *src.lessons* package. When starting, JLM loads a specific lesson from the *lessons.chooser* package. It constitutes the front page linking to all the other lessons available. We envision to add a specific link to this page requesting to load a new lesson from a separate archive file when this feature is implemented.
 
 This external file will probably be a regular JAR file, with the following content:
@@ -31,11 +33,18 @@ This external file will probably be a regular JAR file, with the following conte
 
 h2. Technical: Loading the JAR into the JLM
 
-Loading a JAR into a running Java program requires to define a custom ClassLoader, as the default ClassLoader doesn't allow to load new "classes locations" (here, a JAR) at runtime.
+*In the end*, it turns out that using Reflection to directly access the "addURL" method of the system classloader through Reflection is a working solution. It's ugly but works, assuming that the system classloader is actually an URLClassLoader (which seems to be usually the case). Also, it bypasses the Java protection of visibility, since the _addURL_ method is a _protected_ method.
+
+The _JLMClassLoader_ is now responsible for adding a JAR to the URLClassLoader classpath at runtime, doing so, keeping an internal list of loaded JARs. After adding the JAR, it also loads the lesson contained in it, getting the package name from the _Manifest_ file ([[How to ship a lesson]]).
+
+
+*Previous research:*
+
+bq. Loading a JAR into a running Java program requires to define a custom ClassLoader, as the default ClassLoader doesn't allow to load new "classes locations" (here, a JAR) at runtime.
 → [[http://stackoverflow.com/questions/194698/how-to-load-a-jar-file-at-runtime]]
 An URLClassLoader would allow to add a JAR into the program at runtime.
 
-Digging into the current code reveals that implementing such a loader might be troublesome, as the classes, the html and probably the other resources files aren't loaded in the same place, nor in the same way.
+bq. Digging into the current code reveals that implementing such a loader might be troublesome, as the classes, the html and probably the other resources files aren't loaded in the same place, nor in the same way.
 Options considered at this point:
 * Defining the custom ClassLoader as being the general/default loader for the entire JLM, adding the ability to load a JAR at runtime on top of loading all the other classes.
 * Having the custom ClassLoader defined somewhere, to be used only when loading a JAR, alongside the default ClassLoader. This approach is risky, as the calls to the class loader aren't documented in the existing code, and might not be fully identified.
@@ -43,3 +52,20 @@ Options considered at this point:
 
 bc. (Game.java:93)     lesson = (Lesson) Class.forName(lessonName + ".Main").newInstance();
 (Reader.java:71)   InputStream s = ExerciseTemplated.class.getResourceAsStream(resourceName);
+
+
+h3. References / Resources
+
+*Custom classloader:*
+* [[http://techblug.wordpress.com/2012/03/17/classloader-tips/]]
+* [[http://www.velocityreviews.com/forums/t517526-jars-inside-a-jar-custom-classloader.html]]
+
+* [[http://blog.cyberborean.org/2007/07/04/custom-classloaders-the-black-art-of-java]]
+* [[http://www.javablogging.com/java-classloader-4-loading-a-custom-classloader-on-jvm-start/]]
+* [[http://stackoverflow.com/questions/4095976/how-to-put-custom-classloader-to-use]]
+* [[http://stackoverflow.com/questions/826319/classcastexception-when-casting-to-the-same-class]]
+* [[http://www.coderanch.com/t/384068/java/java/Adding-JAR-file-Classpath-at]]
+
+*Reflection:*
+* [[http://stackoverflow.com/questions/1010919/adding-files-to-java-classpath-at-runtime]]
+* [[http://www.ibm.com/developerworks/library/j-dyn0603/]]

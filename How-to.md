@@ -1,5 +1,9 @@
-# JLM developement explained
+_JLM development explained_
 
-## * [[How to add an exercise]]
-## * [[How to create a world]]
-## * [[How to create a lesson]]
+## Worlds
+* [[How to create a world]]
+
+## Lessons and exercises
+* [[How to create a lesson]]
+* [[How to add an exercise]]
+* [[How to ship a lesson]]
