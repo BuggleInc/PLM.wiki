@@ -1,6 +1,8 @@
 Welcome to the JLM wiki! 
 
-We hope that you will find the information you find here, and that you will contribute the missing ones :) Don't forget: this is a wiki, so YOU can contribute to the documentation, too. And documentation is like sex: when it's good, it's veeery good. And when not, it's always better than nothing.
+We hope that you will find the information you find here, and that you
+will contribute the missing ones :) Don't forget: this is a wiki, so
+YOU can contribute to the documentation, too. 
 
 You will notice that there is almost no documentation dedicated to the users on these pages. This is because we strive to include this documentation in the tool itself instead, and the rare pages that are here should probably be included in the embedded documentation.
 
