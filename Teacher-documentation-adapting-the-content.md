@@ -4,8 +4,8 @@ in the JLM itself to learn how it works. In the following, you will
 learn to do the following tasks:
 
 * [Creating a new lesson](Teacher-documentation-adapting-the-content#adding-a-new-lesson-in-the-source-code)
-* [Adding an exercise to an existing lesson](Teacher-documentation-adapting-the-content#Adding-an-exercise-to-an-existing-lesson)
-* [Shipping a lesson to the pupils](Teacher-documentation-adapting-the-content#Shipping-a-lesson-to-the-pupils), within JLM or as an external jar file 
+* [Adding an exercise to an existing lesson](Teacher-documentation-adapting-the-content#adding-an-exercise-to-an-existing-lesson)
+* [Shipping a lesson to the pupils](Teacher-documentation-adapting-the-content#shipping-a-lesson-to-the-pupils), within JLM or as an external jar file 
 
 ## Adding a new lesson in the source code
 
