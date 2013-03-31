@@ -20,9 +20,7 @@ You will notice that there is almost no documentation dedicated to the users on 
   session, and then to review the class results after the session.
 
 ## Author documentation
-* Creating a new universe (planned). This is actually very simple, 
-  but not documented yet. You should have a look at the Hanoi 
-  universe, for example.
+* [[Creating a new universe]]. This explains how to create a new kind of worlds.
 
 ## Internal documentation
 * [[JLM hacker documentation]]: various informations
