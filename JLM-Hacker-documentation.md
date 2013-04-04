@@ -48,9 +48,8 @@ It's realy trivial on debian and ubuntu boxes:
 
 It should be quite simple on other linux flavors, too. Installing the
 beast on Windows or OSX is more adventurous, and there is no ready to
-use path for this. We managed to get it working on Gérald OSX, but it
-involved editing some of the installation files manually. Sorry about
-it. If you manage to get a nice way to do it, please document it in
+use path for this. We wrote a quick and dirty [[installation guide for OSX|po4a-installation-osx]]. 
+If you manage to get a nice way to do it, please document it in
 this wiki. As we know quite well the po4a guys, we could also get
 changes integrated if needed.
 
