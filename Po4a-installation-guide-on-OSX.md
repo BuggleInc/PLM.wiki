@@ -34,10 +34,13 @@ Edit Makefile from SGMLS module installation directory (), set PERL5DIR variable
 	perl Build.PL
 
 Either you ddd the following line to your .profile
-	export PERLLIB=$PERLLIB:~/Development/po4a-0.44/lib
-and do
-	source ~/.profile
-or, you can run po4a with such a command line
-	PERLLIB=~/Development/po4a-0.44/lib ~/Development/po4a-0.44/po4a po4a.conf
 
-Now 
+	export PERLLIB=$PERLLIB:~/Development/po4a-0.44/lib
+
+and do
+
+	source ~/.profile
+
+or, you can run po4a with such a command line
+
+	PERLLIB=~/Development/po4a-0.44/lib ~/Development/po4a-0.44/po4a po4a.conf
