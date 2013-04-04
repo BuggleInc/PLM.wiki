@@ -1,6 +1,6 @@
 Installation was performed on OSX 10.8.2 (aka Mountain Lion).  The current version of po4a was 0.44. 
 
-1. Download the po4a-0.44.tar.gz source package from http://alioth.debian.org/
+Download the po4a-0.44.tar.gz source package from http://alioth.debian.org/
 
 	tar xvfz po4a-0.44.tar.gz 
 	cd po4a-0.44
@@ -32,9 +32,12 @@ Edit Makefile from SGMLS module installation directory (), set PERL5DIR variable
 
 	sudo make
 	perl Build.PL
-	sudo ./Build install
 
-Add the following line to your .profile
-	export PERLLIB=$PERLLIB:/Users/oster/Documents/Development/po4a-0.44/lib
-
+Either you ddd the following line to your .profile
+	export PERLLIB=$PERLLIB:~/Development/po4a-0.44/lib
+and do
 	source ~/.profile
+or, you can run po4a with such a command line
+	PERLLIB=~/Development/po4a-0.44/lib ~/Development/po4a-0.44/po4a po4a.conf
+
+Now 
