@@ -21,6 +21,7 @@ You will notice that there is almost no documentation dedicated to the users on 
 
 ## Author documentation
 * [[Creating a new universe]]. This explains how to create a new kind of worlds.
+* [[Working with the translations]] gives the basics of our internationalization infrastructure and explains how to update translations and such.
 
 ## Internal documentation
 * [[JLM hacker documentation]]: various informations
