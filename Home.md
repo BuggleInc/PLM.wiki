@@ -8,7 +8,7 @@ You will notice that there is almost no documentation dedicated to the users on 
 ## User documentation
 * [[Keyboard shortcuts]] a very short page describing the shortcuts
   available from the UI. 
-* [[Frequently asked questions]] if your question is not present, don't hesitate to open an issue to request for it.
+* [[Frequently Asked Questions]] if your question is not present, don't hesitate to open an issue to request for it.
 
 ## Teacher documentation
 * [[Adapting the content|Teacher documentation adapting the content]].
