@@ -1,14 +1,14 @@
 Welcome to the JLM wiki! 
 
-We hope that you will find the information you find here, and that you
-will contribute the missing ones :) Don't forget: this is a wiki, so
-YOU can contribute to the documentation, too. 
+We hope that you will find here the information you are looking for (and that you
+will contribute the missing ones :)
 
 You will notice that there is almost no documentation dedicated to the users on these pages. This is because we strive to include this documentation in the tool itself instead, and the rare pages that are here should probably be included in the embedded documentation.
 
 ## User documentation
 * [[Keyboard shortcuts]] a very short page describing the shortcuts
   available from the UI. 
+* [[Frequently asked questions]] if your question is not present, don't hesitate to open an issue to request for it.
 
 ## Teacher documentation
 * [[Adapting the content|Teacher documentation adapting the content]].
