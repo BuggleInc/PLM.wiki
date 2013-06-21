@@ -3,12 +3,12 @@ will contribute the missing ones :)
 
 The JLM documentation is sorted out so that you can easily find what
 you are looking for. Students wanting to use JLM to learn about
-programming should go to the [User
-documentation](Home#user-documentation). Teachers wanting to integrate
-JLM in their teaching and adapt the proposed exercises should go to
-the [Teacher documentation](Home#teacher-documentation). If you want
-to create new exercises, setup new universes alongside with buggles,
-turtles and sorting, you should turn to the [Author
+programming should go to the
+[User documentation](Home#user-documentation) . Teachers wanting to
+integrate JLM in their teaching and adapt the proposed exercises
+should go to the [Teacher documentation](Home#teacher-documentation).
+If you want to create new exercises, setup new universes alongside
+with buggles, turtles and sorting, you should turn to the [Author
 documentation](Home#author-documentation). And of course, if you want
 to hack on the JLM itself, you should have a look at the [Internal
 documentation](Home#internal-documentation).
