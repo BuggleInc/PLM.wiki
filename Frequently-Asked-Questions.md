@@ -8,5 +8,5 @@ We are currently working on an edition mode, but the only solution for now is to
 Don't forget to contribute your exercises back to the community afterward!
 
 # How to import the work session done on another machine?
-You can either use the interface (menu "Session / export" and then menu "Session / import"), or copy the zip files that are located in the ~/.jlm directory.
+You can either use the interface (menu "Session / export" and then menu "Session / import"), or copy the zip files that are located in the ~/.plm directory.
 
