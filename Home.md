@@ -30,7 +30,7 @@ documentation](wiki#internal-documentation).
 ## Author documentation
 * [[Setting up developer environment]]. This explains how to setup your environment.
 * [[Creating a new universe]]. This explains how to create a new kind of worlds.
-* [[Working with the translations]] gives the basics of our internationalization infrastructure and explains how to update translations and such.
+* [[Working on translations]] gives the basics of our internationalization infrastructure and explains how to update translations and such.
 
 ## Internal documentation
 * [[JLM hacker documentation]]: various informations
