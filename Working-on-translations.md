@@ -43,13 +43,13 @@ translations get "fuzzied" while the translation parts are used to
 generate the translated html files.
 
 It may sound a bit strange at the first glance, but it's quite simple
-at the end. Check the [[po4a
-documentation|http://po4a.alioth.debian.org/man/man1/po4a.1.php]],
+at the end. Check the [po4a
+documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php),
 it's quite complete.
 
 ### Adding a new file to translate
 
 Simply add a line in the po4a.conf file at the root of the JLM
-project. The syntax should be quite self-explanatory, but the [[po4a
-documentation|http://po4a.alioth.debian.org/man/man1/po4a.1.php]] is
+project. The syntax should be quite self-explanatory, but the [po4a
+documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php) is
 there for you if you don't feel so.
