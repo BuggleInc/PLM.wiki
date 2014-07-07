@@ -61,3 +61,11 @@ Simply add a line in the po4a.conf file at the root of the JLM
 project. The syntax should be quite self-explanatory, but the [po4a
 documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php) is
 there for you if you don't feel so.
+
+### Starting the translation to a new language
+
+Simply add your ISO language code in the first lines of the po4a.conf file, 
+and relaunch po4a. Good luck! The PLM includes a very large amount of text, 
+but your work is definitely useful. Teaching programming to peoples is the 
+most useful thing you could do on earth. Well, at least, that's an important 
+one ;)
