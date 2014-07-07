@@ -55,6 +55,10 @@ at the end. Check the [po4a
 documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php),
 it's quite complete.
 
+### How should I edit that po file?
+
+I personally use emacs for that, but others tools are listed on the [Gettext](http://en.wikipedia.org/wiki/Gettext) and the [Computer-assisted translation](http://en.wikipedia.org/wiki/Computer-assisted_translation) wikipedia articles.
+
 ### Adding a new file to translate
 
 Simply add a line in the po4a.conf file at the root of the JLM
