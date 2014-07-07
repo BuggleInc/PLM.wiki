@@ -1,4 +1,4 @@
-There is actually two separate translation infrastructure in JLM.
+There is actually two separate translation infrastructure in the PLM.
 The first one is intended to allow the translations of mission texts while the second translates the interface itself (menu, buttons and such). This page describes both (at least it will soon -- only the first it there for now).
 
 ## Translating the missions
