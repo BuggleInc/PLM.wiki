@@ -9,17 +9,19 @@ which was designed to ease the maintainance of documentation
 translations. 
 
 ### TL;DR: Quick guide
+- Clone the git repository on your machine.
 - Install po4a ([how?](Working-on-translations#installing-po4a))
+- On need, add your language to po4a ([how?](Working-on-translations#starting-the-translation-to-a-new-language))
 - Run ```po4a po4a.conf``` from the main directory, to extract the things to translate 
-  ([hu?](Working-on-translations#translation-workflow))
+  ([what do you mean?](Working-on-translations#translation-workflow)).
 - Edit the file ```l10n/missions/<yourlang>.po``` 
   ([with which tool?](Working-on-translations#how-should-i-edit-that-po-file))
-- (if you find a typo, fix it or report it)
+- (if you find a typo, fix it or report it -- [how?](Working-on-translations#i-found-a-typo)).
 - Run ```po4a po4a.conf``` from the main directory, to reinject the translations into master documents.
-  ([what do you mean?](Working-on-translations#translation-workflow))
+  ([hu?](Working-on-translations#translation-workflow)).
 - Commit your po file and the html files (preferably separately).
   Avoid committing the other po files from other languages.
-- Open a pull request.
+- Open a github pull request.
 
 ### Installing po4a
 
@@ -78,13 +80,17 @@ done), or bold sentences rewriting.
 
 Marginally improving the text to make it less bad is marginally
 helping us: it's still not good for the student, and it put an extra
-burden on your fellow translators for other languages. Don't make it
-less bad, make it good! Even if you have to change the text a lot for
+burden on your fellow translators for other languages. _Don't make it
+less bad, make it good!_ Even if you have to change the text a lot for
 that!
 
 In practice, directly change the html file containing the english
 text. Do *not* edit the ```plm.pot``` file, or your changes will be
 overwritten by the next run of po4a.
+
+If you don't want to do the change yourself, or if you are not sure of
+what the correct fix would be, just open a new issue on the bug
+tracker, and we'll fix it for you.
 
 ### Adding a new file to translate
 
