@@ -1,6 +1,10 @@
-Bonjour,
+This page contains some notes from the students that worked on using a
+wiki engine instead of the html pages, to make it easier to write
+pages. This internship was not as successful as it could have been
+since we did not integrate their code at the end. This page is kept
+mainly for historical reasons.
 
-Voici le compte rendu de ce qui a été dit lors de la première réunion PIDR :
+# Compte rendu de la réunion du 16 janvier
 
 Nous avons relu le sujet et nous avons énuméré les 3 points principaux à traiter pour la fin du projet :
 
@@ -29,8 +33,37 @@ L'enseignant pourrait avoir la possibilité de voir le code de chaque étudiant 
 
 Pour la prochaine séance, nous nous fixons comme objectif d'explorer l'architecture et le fonctionnement des modules permettant de gérer les exercices (où se trouve les pages d'énoncé, d'aide, ... quel fonction permet d'exécuter le code de l'élève à la volé, ...). Cela nous permettra de faire un tri des classes et méthodes qui pourront être réutilisées pour concevoir le mode édition.
 
-Nous vous proposons une réunion le mercredi 23 dans l'après midi (à l'heure qui vous convient le mieux) afin de faire le point sur ce qui a été dit la semaine précédente avec Gérald Oster et sur ce qui a déjà été réalisé.
+# Semaine du 21 janvier au 6 février
 
-Cordialement,
+## Travail effectué et réalisations
 
-Alexandre FRANTZ et Richard GUERCI
+- Résalisation d'un éditueur wiki en java
+- Recherche d'information sur le wiki en java : [ici](http://docs.oracle.com/javase/tutorial/uiswing/components/generaltext.html)
+
+## Objectifs à court terme
+
+- implémenter le wiki dans la JLM
+- Décomposer la création d'exercice en plusieurs parties afin de pouvoir l'automatiser directement à partir de java
+
+## Interrogations
+
+- Il n'y a pas de documentation pour créer un Monde, donc ça peut être compliquer d'améliorer la création de monde. Eventuellement on pourra permettre l'édition sous forme de wiki de la description des mondes.
+- Par quoi commencer, les leçons ou les exercices?
+
+# Semaine du 6 février au 20 février
+
+## Travail effectué et réalisations
+
+- avancement de l'editeur wiki
+- mise en place de la syntaxe MarkDown [http://fr.wikipedia.org/wiki/Markdown](http://fr.wikipedia.org/wiki/Markdown)
+- Mise en place d'un accès privé (espace enseignant) avec mot de passe dans la JLM
+
+## Objectifs à court terme
+
+- Incorporer le wiki dans la JLM
+- Traduire les pages html existantes en .md
+- Réaliser un système permettant de mettre ligne les fichiers modifiés et que les autres applications JLM puissent récupérer ces updates
+
+## Interrogations
+
+
