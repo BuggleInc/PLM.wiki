@@ -9,7 +9,7 @@ which was designed to ease the maintainance of documentation
 translations. 
 
 ### TL;DR: Quick guide
-- [Install po4a](Working on translation#Installing po4a)
+- Install po4a ([how?](Working-on-translations#Installing-po4a))
 - Run ```po4a po4a.conf``` from the main directory (to extract the things to translate)
 - Edit the file ```l10n/missions/<yourlang>.po```
 - Run ```po4a po4a.conf``` from the main directory (to reinject the translations into master documents)
