@@ -9,14 +9,14 @@ which was designed to ease the maintainance of documentation
 translations. 
 
 ### TL;DR: Quick guide
-- Install po4a
+- [Install po4a](Working on translation#Installing po4a)
 - Run ```po4a po4a.conf``` from the main directory (to extract the things to translate)
 - Edit the file ```l10n/missions/<yourlang>.po```
 - Run ```po4a po4a.conf``` from the main directory (to reinject the translations into master documents)
 - Commit your po file and the html files (preferably separately). Avoid committing the other po files.
 - Open a pull request.
 
-### installing po4a
+### Installing po4a
 
 The first thing to do is thus to get that software and install it.
 It's realy trivial on debian and ubuntu boxes:
