@@ -10,10 +10,15 @@ translations.
 
 ### TL;DR: Quick guide
 - Install po4a ([how?](Working-on-translations#installing-po4a))
-- Run ```po4a po4a.conf``` from the main directory (to extract the things to translate)
-- Edit the file ```l10n/missions/<yourlang>.po```
-- Run ```po4a po4a.conf``` from the main directory (to reinject the translations into master documents)
-- Commit your po file and the html files (preferably separately). Avoid committing the other po files.
+- Run ```po4a po4a.conf``` from the main directory, to extract the things to translate 
+  ([hu?](Working-on-translations#translation-workflow))
+- Edit the file ```l10n/missions/<yourlang>.po``` 
+  ([with which tool?](Working-on-translations#how-should-i-edit-that-po-file))
+- (if you find a typo, fix it or report it)
+- Run ```po4a po4a.conf``` from the main directory, to reinject the translations into master documents.
+  ([what do you mean?](Working-on-translations#translation-workflow))
+- Commit your po file and the html files (preferably separately).
+  Avoid committing the other po files from other languages.
 - Open a pull request.
 
 ### Installing po4a
@@ -57,13 +62,35 @@ it's quite complete.
 
 ### How should I edit that po file?
 
-I personally use emacs for that, but others tools are listed on the [Gettext](http://en.wikipedia.org/wiki/Gettext) and the [Computer-assisted translation](http://en.wikipedia.org/wiki/Computer-assisted_translation) wikipedia articles.
+I personally use emacs for that, but others tools are listed on the
+[Gettext](http://en.wikipedia.org/wiki/Gettext) and the
+[Computer-assisted translation](http://en.wikipedia.org/wiki/Computer-assisted_translation)
+wikipedia articles.
+
+### I found a typo!
+
+As a translator, you will probably find some typos or unclear
+sentences in the english text. We need to hear from it to fix it!
+Simply note that each time we improve the english text, every
+translations have to be updated to reflect it. As a result, the kind
+of changes that we prefer are either fixing little typos (it must be
+done), or bold sentences rewriting. 
+
+Marginally improving the text to make it less bad is marginally
+helping us: it's still not good for the student, and it put an extra
+burden on your fellow translators for other languages. Don't make it
+less bad, make it good! Even if you have to change the text a lot for
+that!
+
+In practice, directly change the html file containing the english
+text. Do *not* edit the ```plm.pot``` file, or your changes will be
+overwritten by the next run of po4a.
 
 ### Adding a new file to translate
 
-Simply add a line in the po4a.conf file at the root of the JLM
-project. The syntax should be quite self-explanatory, but the [po4a
-documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php) is
+Simply add a line in the po4a.conf file at the root of the PLM
+project. The syntax should be quite self-explanatory, but the 
+[po4a documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php) is
 there for you if you don't feel so.
 
 ### Starting the translation to a new language
