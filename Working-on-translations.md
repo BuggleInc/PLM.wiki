@@ -15,7 +15,7 @@ translations.
 - Run ```po4a po4a.conf``` from the main directory, to extract the things to translate 
   ([what do you mean?](Working-on-translations#translation-workflow)).
 - Edit the file ```l10n/missions/<yourlang>.po``` 
-  ([with which tool?](Working-on-translations#how-should-i-edit-that-po-file))
+  ([with which editor?](Working-on-translations#how-should-i-edit-that-po-file))
 - (if you find a typo, fix it or report it -- [how?](Working-on-translations#i-found-a-typo)).
 - Run ```po4a po4a.conf``` from the main directory, to reinject the translations into master documents.
   ([hu?](Working-on-translations#translation-workflow)).
