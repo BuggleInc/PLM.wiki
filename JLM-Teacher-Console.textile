@@ -1,14 +1,20 @@
+bq. *_This page is outdated and should be rewritten_*
+
+
 h2. Objectives
 
+bq. *_This page is outdated and should be rewritten_*
 The goal of this project is to give teachers the tools:
 * to spot students having difficulties completing the JLM exercises, 
 * to prepare a batch of exercises to be done during a class,
 * to review the class results, allowing to visualize which exercises were the most difficult for students, and analyze other relevant statistics.
 
 At best, the teacher would be able to monitor a map of his classroom, pointing out the students blocked with the JLM.
+bq. *_This page is outdated and should be rewritten_*
 
 h3. Requests from the teacher
 
+bq. *_This page is outdated and should be rewritten_*
 h4. Questions:
 
 Who's here?
@@ -48,3 +54,4 @@ h2. TODO
 * Display results in a nice graph ([[http://codingbat.com/progress-graphs.html]])
 * Leaderboard
 * Support [[http://openbadges.org]] to reward students for finishing exercises/lessons
+bq. *_This page is outdated and should be rewritten_*
