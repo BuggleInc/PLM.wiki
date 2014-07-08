@@ -23,7 +23,7 @@ translations.
   Please avoid committing the other po files from other languages as
   your changes may interact badly with the work of your fellow
   translators in other languages.
-- Open github pull requests when you have some progress to send. Don't wait for the full completion of your translation to send it, but send it every once in a while. That way, if real life prevents you from completing the translation, your work will not get lost.
+- Open github pull requests when you have some progress to send. Don't wait for the full completion of your translation to share it, but send it every once in a while. That way, if real life prevents you from completing the translation, your work will not get lost.
 
 ### Installing po4a
 
