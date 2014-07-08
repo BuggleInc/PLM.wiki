@@ -20,7 +20,9 @@ translations.
 - Run ```po4a po4a.conf``` from the main directory, to reinject the translations into master documents.
   ([hu?](Working-on-translations#translation-workflow)).
 - Commit your po file and the html files (preferably separately).
-  Avoid committing the other po files from other languages.
+  Please avoid committing the other po files from other languages as
+  your changes may interact badly with the work of your fellow
+  translators in other languages.
 - Open a github pull request.
 
 ### Installing po4a
