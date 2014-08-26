@@ -38,3 +38,4 @@ documentation](wiki#internal-documentation).
   load a lesson from a JAR file.
 * [[JLM Server requests]]: Description of all existing messages that
   the JLM and the server module may exchange.
+* [[Adding a new programming language]]: Description of the changes to do in order to add a new programming language to the PLM.
