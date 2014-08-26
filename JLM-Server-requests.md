@@ -1,3 +1,5 @@
+THIS CONTENT IS OUTDATED
+
 Definition of the JLM Server different requests, sent in JSON
 
 # Answer
