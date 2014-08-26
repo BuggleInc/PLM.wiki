@@ -89,7 +89,7 @@ In practice, editing a text containing such conditional elements is very difficu
 
 # Updating the missions
 
-It's now time to update the 170+ exercises to port them to your language. In some sense, it comes 
+It's now time to update the 170+ exercises to port them to your language. It comes down to solving all exercises for your language. But you should do it in external files, not within the PLM itself.
 
 ## Porting the world
 
