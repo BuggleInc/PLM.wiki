@@ -4,7 +4,7 @@ Please bear in mind that this procedure is not tested every day and that things 
 
 Also before starting working this, you should consider that this is a rather long task: Adding the language itself can be fast (depending on the language), but then, you have to port all existing exercises to that new language, including the mission texts. There is over 170 exercises, and all missions represent almost 500kb of raw text. You will have to review all of that, and add specific parts to your language.
 
-If you're still interested, here we go. 
+If you're still interested, here we go. If you start something, please make sure to send pull requests regularly. We'll be able to review your work in its early stage, and the risk of git merge conflicts are reduced if you send your work very often. Also, if you cannot finish that work, someone can continue it in the future instead of leaving it rotting on your hard disk.
 
 # Adding your language to the list of known ones
 
@@ -117,4 +117,4 @@ Please try to limit your changes to the mission texts, as they are fully transla
 
 You should write a new test in plm.core.ExoTest, similar to the other test*Entity(). Don't forget the @Test annotation above it so that junit actually use it.
 
-Once that infrastructure is in place, you have probably several days (weeks?) of work to ensure that all exercises are correctly ported to your language. Good luck, remember that 
+Once that infrastructure is in place, you have probably several days (weeks?) of work to ensure that all exercises are correctly ported to your language. Good luck -- remember that making your beloved language usable in the PLM will make it easier for others to learn that great language!
