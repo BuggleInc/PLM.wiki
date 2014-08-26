@@ -12,7 +12,7 @@ The whole logic concerning a given programming language is usually entirely desc
 
 If you want to add support for Fortran, just add a plm.core.lang.LangFortran class, and add that line to the top of Game:
 
-  	public static final ProgrammingLanguage FORTRAN = new LangFortran();
+	public static final ProgrammingLanguage FORTRAN = new LangFortran();
 
 Also add your language to the list of known languages, in the field Game.programmingLanguages below.
 
@@ -20,7 +20,7 @@ You will need to add some implementations of the abstract methods of Programming
 
 The constructor of your language should give some basic information about the language to the PLM. For Python, it reads as follows. The first argument is the name of your language. The second one is the file extension usually integrated to your language while the third argument is a graphical logo associated to your language.
 
-  	public LangPython() {
+	public LangPython() {
 		super("Python","py",ResourcesCache.getIcon("img/lang_python.png"));
 	}
 
@@ -34,7 +34,7 @@ We now have to fill the methods of your ProgrammingLanguage so that the PLM can 
 
 That's the role of the compileExo method, of course. 
  
- compileExo(Exercise exercise, LogWriter out, StudentOrCorrection whatToCompile) throws PLMCompilerException;
+	compileExo(Exercise exercise, LogWriter out, StudentOrCorrection whatToCompile) throws PLMCompilerException;
 
 You will probably only use the first parameter, which is the exercise currently compiled. The last argument is passed as is the methods that you will use, as shown below.
 
@@ -42,22 +42,23 @@ It's probably a good idea to check how things are done in the other languages to
 
 The source code can be retrieved with  exo.getSourceFilesList(this), which returns the list of all source files associated to the language "this". Get the compilable content for each of these files with something as:
 
-  for (plm.core.model.session.SourceFile sf : exo.getSourceFilesList(this)) {
-    System.out.println("content of file "+sf.getName()+": "+
-        sf.getCompilableContent(runtimePatterns,whatToCompile)+"; offset:"+ sf.getOffset());
-  }
+	for (plm.core.model.session.SourceFile sf : exo.getSourceFilesList(this)) {
+		System.out.println("content of file "+sf.getName()+": "+
+			sf.getCompilableContent(runtimePatterns,whatToCompile)+"; offset:"+ 
+			sf.getOffset());
+	}
 
 The method getCompilableContent() is in charge of some black magic allowing to compile the solution to run the demo, and the student's code when running it. The offset is the amount of lines that got masked before the student code so that we can fix the error message: when Java reports an error at line 21 of a file containing 20 masked line, we should inform the user that there is an error at the first line of what s/he wrote.
 
 ## Mutating entities
 
-  List<Entity> mutateEntities(Exercise exercise, List<Entity> old, StudentOrCorrection whatToMutate)
+	List<Entity> mutateEntities(Exercise exercise, List<Entity> old, StudentOrCorrection whatToMutate)
 
 Once we compiled the code that we had to compile, we should mutate the entities, ie recreate any  entity of the exercise using the class written by the student. Again, there is nothing to do for scripting language, as we use the regular entities in that case. Same for the C programming language. Only the languages that are compiled into bytecode should do something in that method. Check the examples to understand what's going on, that's maybe unusual but not very complex.
 
 ## Executing the entity
 
-  void runEntity(Entity ent, ExecutionProgress progress)
+	void runEntity(Entity ent, ExecutionProgress progress)
 
 That method is in charge of executing the provided entity, as you had guessed. It usually runs in a separate thread so that all entities of a given world can run in parallel.
 
@@ -65,13 +66,14 @@ The content of that method depends again of your language, so make sure to check
 
 Your mileage will certainly vary here, as no language are exactly the same. If possible, try to factorize code between the languages as it is currently done: The class inheritance tree is as follows, actually:
 
- ProgrammingLanguage
-   +--- JVMCompiledLang
-   |      +--- LangJava
-   |      +--- LangScala
-   +--- ScriptingLanguage
-   |      +--- LangPython
-   |      +--- LangRuby (yeah, the PLM can do exercises in Ruby, but nobody updated the lessons yet)
-   |--- LangC
+	 ProgrammingLanguage
+	   +--- JVMCompiledLang
+	   |      +--- LangJava
+	   |      +--- LangScala
+	   +--- ScriptingLanguage
+	   |      +--- LangPython
+	   |      +--- LangRuby (yeah, the PLM can do exercises in Ruby, but nobody updated the lessons yet)
+	   |--- LangC
 
 If you were to add Fortran, you should create a new abstract class ExternalLanguage to factorize some code with LangC. LangJS should become a child of ScriptingLanguage (it would actually work out of the box as every JVM contains a working javascript interpreter -- someone has to update the lessons).
+
