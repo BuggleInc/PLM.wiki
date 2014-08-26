@@ -1,4 +1,4 @@
-THIS CONTENT IS OUTDATED
+# _THIS CONTENT IS OUTDATED_
 
 Definition of the JLM Server different requests, sent in JSON
 
