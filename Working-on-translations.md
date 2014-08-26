@@ -16,7 +16,7 @@ translations.
   ([what do you mean?](Working-on-translations#translation-workflow)).
 - Edit the file ```l10n/missions/<yourlang>.po``` 
   ([with which editor?](Working-on-translations#how-should-i-edit-that-po-file))
-- (if you find a typo, fix it or report it -- [how?](Working-on-translations#i-found-a-typo)).
+- (if you find a typo, fix it (in the source files, NOT in the msgid of the po file) or report it -- [how?](Working-on-translations#i-found-a-typo)).
 - Run ```po4a po4a.conf``` from the main directory, to reinject the translations into master documents.
   ([hu?](Working-on-translations#translation-workflow)).
 - Commit your po file and the html files (preferably separately).
@@ -71,14 +71,17 @@ I personally use emacs for that, but others tools are listed on the
 [Computer-assisted translation](http://en.wikipedia.org/wiki/Computer-assisted_translation)
 wikipedia articles.
 
+If you edit directly the file, you should only edit the msgstr strings. 
+NEVER edit the msgids, or your changes will be lost when the file gets updated.
+
 ### I found a typo!
 
 As a translator, you will probably find some typos or unclear
-sentences in the english text. We need to hear from it to fix it!
-Simply note that each time we improve the english text, every
+sentences in the English text. We need to hear from it to fix it!
+Simply note that each time we improve the English text, every
 translations have to be updated to reflect it. As a result, the kind
 of changes that we prefer are either fixing little typos (it must be
-done), or bold sentences rewriting. 
+done) or bold sentences rewriting, but not fiddling around.
 
 Marginally improving the text to make it less bad is marginally
 helping us: it's still not good for the student, and it put an extra
@@ -87,8 +90,8 @@ less bad, make it good!_ Even if you have to change the text a lot for
 that!
 
 In practice, directly change the html file containing the english
-text. Do *not* edit the ```plm.pot``` file, or your changes will be
-overwritten by the next run of po4a.
+text. Do *not* edit the ```plm.pot``` file nor the msgids of your po file, 
+or your changes will be overwritten by the next run of po4a.
 
 If you don't want to do the change yourself, or if you are not sure of
 what the correct fix would be, just open a new issue on the bug
