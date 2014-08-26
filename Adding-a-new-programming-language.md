@@ -1,4 +1,4 @@
-This page shortly describes what's needed to add a new programming language to the PLM. 
+This page shortly describes what's needed to add a new programming language to the PLM.
 
 Please bear in mind that this procedure is not tested every day and that things will certainly differ a bit from what's described here.
 
@@ -64,6 +64,8 @@ That method is in charge of executing the provided entity, as you had guessed. I
 
 The content of that method depends again of your language, so make sure to check what the other languages do. Java and Scala entities are launched by just executing their run() method that was redefined by the student (possibly with some templating). Scripting languages start a script engine, inject the entity into it, run the World.setupBinding() so that the world bindings are injected to the engine, and then launch the script in the engine. C starts an external program and read in a pipe the commands that the student code runs, and reflect them in the JVM. In Lightbot, the run() method of the entity interprets the "source code" without compilation.
 
+## Conclusion on PLM engine changes
+
 Your mileage will certainly vary here, as no language are exactly the same. If possible, try to factorize code between the languages as it is currently done: The class inheritance tree is as follows, actually:
 
 	 ProgrammingLanguage
@@ -77,3 +79,42 @@ Your mileage will certainly vary here, as no language are exactly the same. If p
 
 If you were to add Fortran, you should create a new abstract class ExternalLanguage to factorize some code with LangC. LangJS should become a child of ScriptingLanguage (it would actually work out of the box as every JVM contains a working javascript interpreter -- someone has to update the lessons).
 
+# Changing the mission editor
+
+Writing mission texts in not trivial because your text has to be adapted to the programming language currently used by the student. This is done through pseudo-wiki markups (while the mission texts are in HTML for now). The following will write "Arrays" in either java or scala, "Lists" in python, and nothing in the other programming languages.
+
+	[!java|scala]Arrays[/!][!python]Lists[/!]
+
+In practice, editing a text containing such conditional elements is very difficult. You should instead use the integrated mission text's editor, which main class is  plm.core.ui.editor.MissionEditorApp. But before you can use it to your own language, you should update the editor to inform it about the new language (actually, that should be all automatic, but we are not here yet). This will display the parts specific to each languages in a given color, allowing to verify that the text fits in all languages in one glance.
+
+# Updating the missions
+
+It's now time to update the 170+ exercises to port them to your language. In some sense, it comes 
+
+## Porting the world
+
+Each kind of world exports some builtins that can be used by the entities. The BuggleWorld provides forward() and others, the SortingWorld provides swap(), and so on. You need to ensure that these builtins are available in your language. There is nothing to do for JVMCompiled languages, I guess.
+
+For scripting languages, check the setupBindings() methods of each World class. In most case, you should propagate the orders that you get to the "object" entity, that is injected into your scripting engine.
+
+For external languages, you should be able to reuse what was done for the C language, I guess.
+
+## Porting each exercise
+
+You should write a (path)/(exercise)Entity.(extension) file (such as src/lessons/welcome/environment/EnvironmentEntity.f) containing the entity that can solve the exercise. It may seem useless to solve the exercise in your new programming language, but it actually helps checking that every needed builtins are injected in the engine, and that the mission text is clear enough.
+
+As usual when writing an solutionEntity, the template (that is, the initial text provided to the user) should be between lines reading "BEGIN TEMPLATE" and "END TEMPLATE". These should probably be commented in an appropriate way for your programming language. The solution must be within the template, between lines reading "BEGIN SOLUTION" and "END SOLUTION". The text within these markers will be removed before presenting it as initial text to the user.
+
+Everything outside the BEGIN/END TEMPLATE marker will remain as is in the compiled file, and you can use it to define new methods or variables. As usual, check what's done for the other languages to understand in all details how things are supposed to work.
+
+## Updating the mission texts
+
+You should also update (path)/(exercise).html that contains the mission text of that lesson. You probably want to use our integrated editor to ensure that you don't break the other languages when adding your. Do not ever change the (path)/(exercise).(lang).html files, but translate the po files instead (please refer to the relevant documentation).
+
+Please try to limit your changes to the mission texts, as they are fully translated in several languages: English, the original that you write, French, that I write and Brazilian, that Fred writes. An aging Italian translation awaits for a new volunteer, if you are interested. Each time you change a single letter in your text, every translator has to review your changes and update their own text. It means that you should change what's needed, but you should really try to limit the amount of changes. The worst that you can do is to fiddle endlessly with the mission text to fit your cosmetic tastes.
+
+## Unit testing your work
+
+You should write a new test in plm.core.ExoTest, similar to the other test*Entity(). Don't forget the @Test annotation above it so that junit actually use it.
+
+Once that infrastructure is in place, you have probably several days (weeks?) of work to ensure that all exercises are correctly ported to your language. Good luck, remember that 
