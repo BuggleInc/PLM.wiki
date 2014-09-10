@@ -81,7 +81,7 @@ public class MyExercise extends ExerciseTemplated {
 }
 ```
 
-* If you want to define the intial state of the world
+* If you want to define the initial state of the world
   programmatically, do so in the exercise constructor. Of course, you
   may want to do more things than in this little example, by adding
   walls and changing the ground color.
