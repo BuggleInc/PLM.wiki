@@ -3,7 +3,7 @@
 * [[Frequently Asked Questions]]
 
 # Teacher documentation
-* [[Adapting the content|Teacher documentation adapting the content]].
+* [[Adapting the content|Teacher documentation adapting the content]]
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
