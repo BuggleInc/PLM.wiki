@@ -5,7 +5,9 @@
 * [[Frequently Asked Questions]]
 
 # Teacher documentation
-* [[Adapting the content|Teacher documentation adapting the content]]
+* [[Creating a new lesson]]
+* [[Creating a new exercise]]
+* [[Shipping a lesson]]
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation

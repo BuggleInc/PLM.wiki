@@ -19,9 +19,11 @@ documentation](wiki#internal-documentation).
 * [[Frequently Asked Questions]] if your question is not present, don't hesitate to open an issue to request for it.
 
 ## Teacher documentation
-* [[Adapting the content|Teacher documentation adapting the content]].
-  This explains how to create a new lesson, how to populate it with
-  exercises and how to package it and ship it to the pupils.
+* [[Creating a new lesson]]: how to create a new empty lesson.
+* [[Creating a new exercise]]: how to add an extra exercise to
+  a given lesson.
+* [[Shipping a lesson]]: how to package a (modified) lesson and ship
+  it to the pupils. 
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
