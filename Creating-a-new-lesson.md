@@ -24,9 +24,9 @@ public class Main extends Lesson {
    
 3. List your Main.html file in the _po4a.conf_ configuration file so
    that it becomes translatable, and use po4a to translate it to other
-   languages (see also [[JLM-Hacker-documentation]]).
+   languages (see also [[PLM-Hacker-documentation]]).
 
 4. You now have an empty lesson. You probably want to populate your
    lesson by [[Adding a new exercise]].
 
-5. Afterward, you may want to [[Ship a lesson]].
+5. Afterward, you may want to [[Ship a modified lesson]].
