@@ -16,7 +16,7 @@ public class Main extends Lesson {
 ```
 
 2. Describe your lesson in the file _lessons/mylesson/Main.html_. This should
-   be done in english if you want to get it merged back into the JLM
+   be done in english if you want to get it merged back into the PLM
    project, but there is no obligation to merge it. You are perfectly
    free to develop lessons for your own usage if you don't feel like
    contributing back to the project, in which cas you are naturally

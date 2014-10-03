@@ -1,12 +1,12 @@
-This page will teach you how to write new universes in JLM. For that, we will reimplement the Hanoi world (available in the recursion lesson) step-by-step. This lesson covers quite advanced topics and suppose that you are fluent in Java and confident with the use of the JLM framework already. If not, you probably want to take another lesson before.
+This page will teach you how to write new universes in PLM. For that, we will reimplement the Hanoi world (available in the recursion lesson) step-by-step. This lesson covers quite advanced topics and suppose that you are fluent in Java and confident with the use of the PLM framework already. If not, you probably want to take another lesson before.
 
 # What is an universe 
-Every JLM universe is composed of 4 main components:
+Every PLM universe is composed of 4 main components:
 
 * **The world:** it contains the state of the universe.
 * **The view:** it allows to draw the world and the entities on the screen.
 * **The entity ancestor:** the code written by the student will derive from this class, which contains some state specific to the entity, and every accessor to let the entity interact with its world.
-* **The entity interactive control panel:** this is the little panel displayed under the world view in the JLM interface. It allows to interactively control the selected entity. As you can see from the existing universes, this is optional. If you don't provide any, the panel will remain blank, preventing the users from interactively controlling the entities.
+* **The entity interactive control panel:** this is the little panel displayed under the world view in the PLM interface. It allows to interactively control the selected entity. As you can see from the existing universes, this is optional. If you don't provide any, the panel will remain blank, preventing the users from interactively controlling the entities.
 
 In addition, designing a new universe without instanciating is not very helpful. So you probably want to design a new exercise where your universe comes to play. For every details on adding exercises, please check [[Teacher-documentation-adapting-the-content]]. Here is what you need to know for now:
 
@@ -14,13 +14,13 @@ In addition, designing a new universe without instanciating is not very helpful.
 * Each **exercise** object is in charge of instantiating the worlds used, set them up (adding walls and baggles in BuggleWorld, or changing the elevation and adding lamps in the LightBotWorld, etc), and populate them with entities correctly setup (location, color, etc).
 * Most of the exercises also provide a specific **answer entity** that can solve the exercise. It serve both to compute the initial content of the code editor, and to compute the objective world. Please see [[Teacher-documentation-adapting-the-content]] for more details.
 
-The very first element you want to write in a new JLM universe is a partial world implementation including the internal state. Later, you will complete the World class to provide entities ways to interact and modify their world, and we will also implement the other elements of the universe.
+The very first element you want to write in a new PLM universe is a partial world implementation including the internal state. Later, you will complete the World class to provide entities ways to interact and modify their world, and we will also implement the other elements of the universe.
 
-Before you jump in writing your World implementation, you should understand the big JLM picture, and how worlds are used internally.
+Before you jump in writing your World implementation, you should understand the big PLM picture, and how worlds are used internally.
 
-# JLM worlds big picture
+# PLM worlds big picture
 
-As you know, every JLM exercise can contain one or several worlds, each containing one or several entities. The code written by the student is executed in the entities, which must interact with their world to change it from its initial state to its goal state.
+As you know, every PLM exercise can contain one or several worlds, each containing one or several entities. The code written by the student is executed in the entities, which must interact with their world to change it from its initial state to its goal state.
 
 This multiplication of worlds and entities is used to test the student code in several conditions. It is thus similar to test cases, aiming at full testing coverage of the student code.
 
@@ -50,6 +50,6 @@ The length of this method naturally depends on the complexity of your world stat
 
 ### Allowing the graphical rendering of Worlds
 
-Some specific steps naturally must be taken so that JLM can graphically display your world. For that, you must write a specific class extending `jlm.universe.WorldView`, and provide some protected methods so that the View can retrieve the state to display. 
+Some specific steps naturally must be taken so that PLM can graphically display your world. For that, you must write a specific class extending `jlm.universe.WorldView`, and provide some protected methods so that the View can retrieve the state to display. 
 
 (To be continued)
