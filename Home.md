@@ -34,8 +34,6 @@ documentation](wiki#internal-documentation).
 
 ## Internal documentation
 * [[PLM hacker documentation]]: various informations
-* [[Lessons jar]]: working documentation on the mechanism allowing to
-  load a lesson from a JAR file.
 * [[PLM Server requests]]: **OUTDATED** Description of all existing messages that
   the PLM and the server module may exchange.
 * [[Adding a new programming language]]: Description of the changes to do in order to add a new programming language to the PLM.
