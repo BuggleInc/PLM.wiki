@@ -1,4 +1,4 @@
-Here are some quick notes about how to hack on JLM. The documentation
+Here are some quick notes about how to hack on PLM. The documentation
 is a bit sparse, but that's a wiki. Feel free to improve it ;)
 
 ## Git workflow
@@ -20,11 +20,11 @@ french texts.
 
 About sharing the text between Java and Python, we have something
 working, but it's not very satisfying. It may well change in the
-future (see [[https://github.com/oster/JLM/issues/37]] for example).
+future (see [[https://github.com/oster/PLM/issues/37]] for example).
 For now, we use the HTML class attribute of elements to separate the
 progLangs. But Java CSS support is to weak to use it directly, so we
 have to actually kill the parts destinated to other languages (that's
-done in JlmHtmlEditorKit). It's hackish, not really robust and kinda
+done in PlmHtmlEditorKit). It's hackish, not really robust and kinda
 cumbersome to use. In particular, you cannot use the tag because the
 EditorKit don't seem to seem them (don't ask why). As a result, we had
 to duplicate whole paragraphs just to change one word.
