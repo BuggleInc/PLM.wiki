@@ -1,3 +1,5 @@
+[[Home]]
+
 # User documentation
 * [[Keyboard shortcuts]] 
 * [[Frequently Asked Questions]]
