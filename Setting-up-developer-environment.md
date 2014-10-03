@@ -4,7 +4,7 @@ One solution is to simply clone our git repository, for example by typing "git c
 
 An easier solution is to create an account on the github interface (make sure to read the TOS to check if they are acceptable to you), and fork our repository on your account. That way, you will benefit of all the neat tools provided by github. Check the [github documentation](https://help.github.com/articles/fork-a-repo/) for more information. 
 
-While you are at it, please consider [starring PLM](https://help.github.com/articles/about-stars/) ;)
+While you are at it, please consider [starring](https://help.github.com/articles/about-stars/) the PLM ;)
 
 # Eclipse set up
 
