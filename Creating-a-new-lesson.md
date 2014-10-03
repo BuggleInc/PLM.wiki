@@ -29,4 +29,5 @@ public class Main extends Lesson {
 4. You now have an empty lesson. You probably want to populate your
    lesson by [[Adding a new exercise]].
 
-5. Afterward, you may want to [[Ship a modified lesson]].
+5. Afterward, you may want to [ship your lesson](Shipping a modified
+   lesson) to the pupils.
