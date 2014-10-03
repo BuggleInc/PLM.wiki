@@ -2,7 +2,7 @@
 
 One solution is to simply clone our git repository, for example by typing "git clone git@github.com:oster/PLM.git" on the command line. But this is somehow cumbersome as you will have to deal with the git interface by yourself. In particular, when you change something, you have to extract the diff by yourself and send it per email.
 
-An easier solution is to create an account on the github interface (make sure to read the TOS to check if they are acceptable to you), and fork our repository on your account. That way, you will benefit of all the neat tools provided by github. Check the [github documentation](https://help.github.com/articles/fork-a-repo/) for more information.
+An easier solution is to create an account on the github interface (make sure to read the TOS to check if they are acceptable to you), and fork our repository on your account. That way, you will benefit of all the neat tools provided by github. Check the [github documentation](https://help.github.com/articles/fork-a-repo/) for more information. While you are at it, consider [starring PLM](https://help.github.com/articles/about-stars/) ;)
 
 # Eclipse set up
 
