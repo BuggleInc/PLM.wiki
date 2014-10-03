@@ -7,7 +7,7 @@
 # Teacher documentation
 * [[Creating a new lesson]]
 * [[Creating a new exercise]]
-* [[Shipping a lesson]]
+* [[Shipping a modified lesson]]
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
