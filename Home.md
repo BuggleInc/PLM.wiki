@@ -22,10 +22,7 @@ documentation](wiki#internal-documentation).
 * [[Adapting the content|Teacher documentation adapting the content]].
   This explains how to create a new lesson, how to populate it with
   exercises and how to package it and ship it to the pupils.
-* [[PLM Teacher Console]]. **OUTDATED** This explains how to leverage the PLM
-  console to spot students having difficulties and needing your
-  guidance, prepare a batch of exercises to be done during a class
-  session, and then to review the class results after the session.
+* [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
 * [[Setting up developer environment]]. This explains how to setup your environment.
@@ -34,6 +31,5 @@ documentation](wiki#internal-documentation).
 
 ## Internal documentation
 * [[PLM hacker documentation]]: various informations
-* [[PLM Server requests]]: **OUTDATED** Description of all existing messages that
-  the PLM and the server module may exchange.
+* [[PLM Server requests]]: **OUTDATED**
 * [[Adding a new programming language]]: Description of the changes to do in order to add a new programming language to the PLM.
