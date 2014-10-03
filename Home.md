@@ -20,7 +20,7 @@ documentation](wiki#internal-documentation).
 
 ## Teacher documentation
 * [[Creating a new lesson]]: how to create a new empty lesson.
-* [[Creating a new exercise]]: how to add an extra exercise to
+* [[Adding a new exercise]]: how to add an extra exercise to
   a given lesson.
 * [[Shipping a modified lesson]]: how to package a modified lesson and ship
   it to the pupils. 
