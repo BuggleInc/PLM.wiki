@@ -22,8 +22,7 @@ documentation](wiki#internal-documentation).
 * [[Creating a new lesson]]: how to create a new empty lesson.
 * [[Adding a new exercise]]: how to add an extra exercise to
   a given lesson.
-* [[Shipping a modified lesson]]: how to package a modified lesson and ship
-  it to the pupils. 
+* [[Shipping a modified lesson]]: how to package and ship a modified lesson. 
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
