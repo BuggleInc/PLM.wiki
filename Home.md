@@ -27,9 +27,9 @@ documentation](wiki#internal-documentation).
 ## Author documentation
 * [[Setting up developer environment]]: how to setup your environment.
 * [[Creating a new universe]]: how to create a new kind of worlds.
-* [[Working on translations]] gives the basics of our internationalization infrastructure and explains how to update translations and such.
+* [[Working on translations]] presents our internationalization infrastructure and explains how to update translations and such.
 
 ## Internal documentation
 * [[PLM hacker documentation]]: various informations
 * [[PLM Server requests]]: **OUTDATED**
-* [[Adding a new programming language]]: Description of the changes to do in order to add a new programming language to the PLM.
+* [[Adding a new programming language]]: if you want more than Java, Python, Scala and C.
