@@ -1,10 +1,9 @@
-Welcome to the PLM wiki! We hope that you will find here the information you are looking for (and that you
-will contribute the missing ones :) 
+Welcome to the PLM wiki! We hope that you will find here the information 
+you are looking for (and that you will contribute the missing ones :) 
 
-The PLM documentation is sorted out so that you can easily find what
-you are looking for. Students wanting to use PLM to learn about
-programming should go to the
-[User documentation](wiki#user-documentation). Teachers wanting to
+Most information about using the PLM as a learner should be contained 
+within the framework itself, so [these pages](wiki#User-documentation)
+only contain sparse informations about it. Teachers wanting to
 integrate PLM in their teaching and adapt the proposed exercises
 should go to the [Teacher documentation](wiki#teacher-documentation).
 If you want to create new exercises, setup new universes alongside
