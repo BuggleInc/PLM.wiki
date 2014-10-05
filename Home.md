@@ -26,8 +26,8 @@ documentation](wiki#internal-documentation).
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
-* [[Setting up developer environment]]. This explains how to setup your environment.
-* [[Creating a new universe]]. This explains how to create a new kind of worlds.
+* [[Setting up developer environment]]: how to setup your environment.
+* [[Creating a new universe]]: how to create a new kind of worlds.
 * [[Working on translations]] gives the basics of our internationalization infrastructure and explains how to update translations and such.
 
 ## Internal documentation
