@@ -15,7 +15,7 @@ documentation](wiki#internal-documentation).
 ## User documentation
 * [[Keyboard shortcuts]] a very short page describing the shortcuts
   available from the UI. 
-* [[Frequently Asked Questions]] if your question is missing, please open an issue about it.
+* [[Frequently Asked Questions]] if your question is missing, please open an issue.
 
 ## Teacher documentation
 * [[Creating a new lesson]]: how to create a new empty lesson.
