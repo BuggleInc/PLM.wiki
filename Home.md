@@ -1,23 +1,14 @@
 Welcome to the PLM wiki! We hope that you will find here the information 
 you are looking for (and that you will contribute the missing ones :) 
 
-Most information about using the PLM as a learner should be contained 
-within the framework itself, so [these pages](wiki#User-documentation)
-only contain sparse informations about it. Teachers wanting to
-integrate PLM in their teaching and adapt the proposed exercises
-should go to the [Teacher documentation](wiki#teacher-documentation).
-If you want to create new exercises, setup new universes alongside
-with buggles, turtles and sorting, you should turn to the [Author
-documentation](wiki#author-documentation). And of course, if you want
-to hack on the PLM itself, you should have a look at the [Internal
-documentation](wiki#internal-documentation).
-
 ## User documentation
+This documentation is very sparse, as most of the information are in the PLM itself.
 * [[Keyboard shortcuts]] a very short page describing the shortcuts
   available from the UI. 
 * [[Frequently Asked Questions]] if your question is missing, please open an issue.
 
 ## Teacher documentation
+These pages explain how to easily adapt the PLM to your teachings.
 * [[Creating a new lesson]]: how to create a new empty lesson.
 * [[Adding a new exercise]]: how to add an extra exercise to
   a given lesson.
@@ -25,11 +16,13 @@ documentation](wiki#internal-documentation).
 * [[PLM Teacher Console]]. **OUTDATED** 
 
 ## Author documentation
+These pages present how to extend the PLM to new teaching situations.
 * [[Setting up developer environment]]: how to setup your environment.
 * [[Creating a new universe]]: how to create a new kind of worlds.
 * [[Working on translations]] presents our internationalization infrastructure and explains how to update translations and such.
 
 ## Internal documentation
+Have a look at these pages if you plan to hack on the PLM itself.
 * [[PLM hacker documentation]]: various informations
 * [[PLM Server requests]]: **OUTDATED**
 * [[Adding a new programming language]]: if you want more than Java, Python, Scala and C.
