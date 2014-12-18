@@ -1,8 +1,8 @@
-There is actually several translation infrastructures in the PLM.  You can first
-translate the [mission texts](Working-on-translations#Translating-the-missions);
-You can translate the interface itself (menu, buttons and such) and you can
-translate the world primitives (such as _forward()_ for buggles). This page
-describes them all (even if only the first one have sufficient details for now).
+The PLM entails several categories of text that need to be translated.
+You can [translate the interface](Working-on-translations#interfaces-translation-quick-guide) itself (menu, buttons and such);
+You can first [translate the mission texts](Working-on-translations#missions-translation-quick-guide)
+and you can [translate the builtins](Working-on-translations#builtins-translation-quick-guide) (such as _forward()_ for buggles).
+This page describes how to do this.
 
 ## Interface's Translation Quick Guide
 
