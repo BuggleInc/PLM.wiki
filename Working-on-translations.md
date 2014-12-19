@@ -9,7 +9,7 @@ This page describes how to do this.
 We use standard gettext for the interface:
 
 - Fork and clone the git repository on your machine
-- On need, add your language to the PLM interface ([how?](Working-on-translations#Translating-the-interface-to-a-new-language)).
+- On need, add your language to the PLM interface ([how?](Working-on-translations#translating-the-interface-to-a-new-language)).
 - Edit the file ```l10n/engine/<yourlang>.po``` 
   ([with which editor?](Working-on-translations#how-should-i-edit-that-po-file)).
 - (if you find a typo, fix it (in the Java/Scala source files, NOT in the msgid of the po file) or report it -- [how?](Working-on-translations#i-found-a-typo)).
@@ -27,7 +27,7 @@ translate the missions and lessons. Here is a TL;DR guide:
  
 - Fork and clone the git repository on your machine.
 - Install po4a ([how?](Working-on-translations#installing-po4a))
-- On need, add your language to po4a ([how?](Working-on-translations#starting-the-translation-to-a-new-language))
+- On need, add your language to po4a ([how?](Working-on-translations#translating-the-missions-to-a-new-language))
 - Run ```po4a po4a.conf``` from the main directory, to extract the things
   to translate   ([what do you mean?](Working-on-translations#translation-workflow)).
 - Edit the file ```l10n/missions/<yourlang>.po``` 
@@ -104,6 +104,14 @@ The PLM interface contains quite a lot of strings, but much less than the
 pedagogical content, which is much longer to fully translate. So translating the
 interface is a good starting task.
 
+
+### Translating the missions to a new language
+
+Simply add your ISO language code in the first lines of the po4a.conf file, and
+relaunch po4a. Good luck! The PLM includes a very large amount of text, but your
+work is definitely useful. Teaching programming to peoples is the most useful
+thing you could do on earth. Well, at least, that's an important one ;)
+
 ### Installing po4a
 
 The first thing to do is thus to get that software and install it.
@@ -150,12 +158,4 @@ Simply add a line in the po4a.conf file at the root of the PLM
 project. The syntax should be quite self-explanatory, but the 
 [po4a documentation](http://po4a.alioth.debian.org/man/man1/po4a.1.php) is
 there for you if you don't feel so.
-
-
-### Translating the missions to a new language
-
-Simply add your ISO language code in the first lines of the po4a.conf file, and
-relaunch po4a. Good luck! The PLM includes a very large amount of text, but your
-work is definitely useful. Teaching programming to peoples is the most useful
-thing you could do on earth. Well, at least, that's an important one ;)
 
