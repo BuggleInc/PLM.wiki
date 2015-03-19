@@ -7,4 +7,7 @@ You can either use the interface (menu "Session / export" and then menu "Session
 
 Another solution is copy your UUID on the machine on which you started
 your session, and create a user with the same UUID on the new machine.
-The PLM will automaticaly copy all your files at startup.
+The PLM will automatically copy all your files at startup.
+
+# But my name is not Dave!
+I guess that the computer just told you "I'm sorry Dave, I'm afraid I cannot let you use that function" or something similar. This happens when you try to solve a problem in a forbidden way (such as teleporting in a maze). You should not do that of course. Note that this sentence is a reference to HAL, as shown here: https://www.youtube.com/watch?v=ARJ8cAGm6JE
