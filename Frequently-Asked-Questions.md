@@ -11,3 +11,6 @@ The PLM will automatically copy all your files at startup.
 
 # But my name is not Dave!
 I guess that the computer just told you "I'm sorry Dave, I'm afraid I cannot let you use that function" or something similar. This happens when you try to solve a problem in a forbidden way (such as teleporting in a maze). You should not do that of course. Note that this sentence is a reference to HAL, as shown here: https://www.youtube.com/watch?v=ARJ8cAGm6JE
+
+# Where is the rest of the documentation?
+Most of the documentation is accessible from the menu bar on the right of this page, and the rest is directly integrated to the environment.
