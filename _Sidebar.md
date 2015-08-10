@@ -18,3 +18,4 @@
 ## Internal documentation
 * [[PLM hacker documentation]]
 * [[Adding a new programming language]]
+* [[Porting an exercise to Blockly]]

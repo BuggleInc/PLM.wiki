@@ -25,3 +25,4 @@ These pages present how to extend the PLM to new teaching situations.
 Have a look at these pages if you plan to hack on the PLM itself.
 * [[PLM hacker documentation]]: various informations
 * [[Adding a new programming language]]: if you want more than Java, Python, Scala and C.
+* [[Porting an exercise to Blockly]]: That programming language is a bit specific
