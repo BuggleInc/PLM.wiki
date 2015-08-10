@@ -16,6 +16,6 @@
 * [[Working on translations]] 
 
 ## Internal documentation
-* [[Understanding the code organization]]
+* [[Code organization]]
 * [[Adding a new programming language]]
 * [[Porting an exercise to Blockly]]

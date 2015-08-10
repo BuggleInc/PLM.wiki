@@ -23,6 +23,6 @@ These pages present how to extend the PLM to new teaching situations.
 
 ## Internal documentation
 Have a look at these pages if you plan to hack on the PLM itself.
-* [[Understanding the code organization]]: This page gets outdated very quickly :(
+* [[Code organization]]: This page is not very informative yet :(
 * [[Adding a new programming language]]: If you want more than Java, Python, Scala and C.
-* [[Porting an exercise to Blockly]]: That programming language is a bit specific
+* [[Porting an exercise to Blockly]]: That programming language is a bit specific.
