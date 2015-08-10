@@ -24,5 +24,4 @@ These pages present how to extend the PLM to new teaching situations.
 ## Internal documentation
 Have a look at these pages if you plan to hack on the PLM itself.
 * [[PLM hacker documentation]]: various informations
-* [[PLM Server requests]]: **OUTDATED**
 * [[Adding a new programming language]]: if you want more than Java, Python, Scala and C.

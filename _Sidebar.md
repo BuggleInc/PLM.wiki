@@ -17,5 +17,4 @@
 
 ## Internal documentation
 * [[PLM hacker documentation]]
-* [[PLM Server requests]]: **OUTDATED** 
 * [[Adding a new programming language]]
