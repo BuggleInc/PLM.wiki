@@ -16,6 +16,6 @@
 * [[Working on translations]] 
 
 ## Internal documentation
-* [[PLM hacker documentation]]
+* [[Understanding the code organization]]
 * [[Adding a new programming language]]
 * [[Porting an exercise to Blockly]]

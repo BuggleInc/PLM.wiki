@@ -1,5 +1,13 @@
 
+## Modifying lessons
 
+The lessons integrated into the tool are quite complicated to edit and
+maintain. This is because they are translated between several human languages,
+and also because they are used for all supported programming
+language. About the translation between human language, you should
+only edit the english HTML, **never edit the translated HTML**. If you do
+so, your work will get lost the next time that the translated HTML is
+regenerated with po4a.
 
 ## Shipping a lesson to the pupils
 
