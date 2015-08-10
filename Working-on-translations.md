@@ -2,8 +2,9 @@ The PLM entails several categories of text that need to be translated.
 You can first [translate the mission texts](Working-on-translations#missions-translation-quick-guide),
 you can [translate the web interface](Working-on-translations#web-interfaces-translation-quick-guide)
 and you can [translate the builtins](Working-on-translations#builtins-translation-quick-guide) (such as _forward()_ for buggles).
-If you really want, you can also [translate the interface of the old (deprecated) Java application](Working-on-translations#java-interfaces-translation-quick-guide) itself (menu, buttons and such).
 This page describes how to do this.
+
+If you really want, you can also [translate the interface of the old (deprecated) Java application](Working-on-translations#java-interfaces-translation-quick-guide) itself, but that's not really advised at this point.
 
 ## Web Interface's Translation Quick Guide
 
