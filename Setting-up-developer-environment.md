@@ -2,18 +2,46 @@
 
 This is the version that you should be using.
 
+### Understanding the big picture
+
+When the learner types the code in the web browser, the javascript of
+the page sends the code to the server using a websocket and waits for
+the answer.
+
+In production, we need to sandbox the student code or a simple
+```System.exit(0)``` in the student code will shut down your server
+(and much worse things can happen).
+
+But this complexifies the infrastructure so we often don't do so when
+working on the PLM. We call the execution sandboxes the [PLM
+Judges](https://github.com/BuggleInc/PLM-judge). If you use one, the
+server will forward the learner code to the judge through a RabbitMQ
+messaging queue, so that you can easily plug several judge to deal
+with your workload. 
+
+When the code gets executed (either on the server directly or
+sandboxed by a judge), it produces the animation steps. They are
+snapshots of the world state that should be presented graphically to
+the learner. The server then returns these json strings back to the
+javascript that does all the animation magic.
+
 ### Getting the dependencies
 
-- 1. [Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
-  That's the application framework that we use. It bases the whole thing.
-- 2. [Install MongoDB](http://docs.mongodb.org/manual/installation/)
-  if you plan to use account features. 
+[Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
+That's the application framework that we use. It bases the whole thing.
+  
+If you want to use or modify the account features (logging to the
+infrastructure), you need to 
+[install MongoDB](http://docs.mongodb.org/manual/installation/). But
+you don't need these if you want to develop or adapt the pedagogical
+content or the core features.
 
-To work on the server, you don't have to [install a separate Judge](https://github.com/BuggleInc/PLM-judge): 
-the student code will run directly on the server. This is not something
-that you want to do in a production settings as the student can stop
-your server with a simple ```System.exit(0);``` but this is sufficient
-for local developments.
+If you need to [install a separate
+Judge](https://github.com/BuggleInc/PLM-judge) either because you want
+to deploy the PLM in production or because you want to work on the
+Judge itself, you should follow the instructions given in that
+project. It's a bit difficult right now, and we will extend the
+instructions here once it clarifies.
 
 ### Getting the application code
 
@@ -34,12 +62,34 @@ To access to your application, browse to <http://localhost:9000> If
 you want to start it on port 8080 instead, use ```activator "~run
 8080"```
 
+### Modifying the webPLM
+
+The project is composed of several sub-projects that are not really
+nicely combined right now. The instructions are a bit different
+depending on what you want to do.
+
+If you want to modify the server itself or the client part (the
+javascript), just hack the code in the webPLM repository.
+
+If you want to change the pedagogical content (missions and
+challenges, ie exercises and lessons), the universes or the core of
+the library, it gets a bit tricky because theses bits don't live in
+the webPLM repository. Instead, they are currently used directly from
+a modified jarfile of the heavy client. So you need to checkout the
+```library``` branch of PLM, do your changes, recompile a jarfile, and
+copy it back in the webPLM source tree:
+
+    git clone git@github.com:BuggleInc/PLM.git --branch library
+    cd PLM
+    (edit the files you want)
+    ant dist
+    cp dist/plm-2.6*jar path_to_webPLM/lib
+    (restart webPLM if not run in debug mode)
+
 # Working on the heavy Java client
 
 Please note that you should not work on that code base anymore, but
-try to improve the web version instead. But unfortunately, there is
-currently no documentation yet on how to setup an environment to work
-on webPLM... Sorry.
+try to improve the web version instead.
 
 ### Retrieving the source code
 
