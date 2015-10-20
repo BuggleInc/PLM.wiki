@@ -1,3 +1,39 @@
+# Working on the web version
+
+This is the version that you should be using.
+
+### Getting the dependencies
+
+- 1. [Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
+  That's the application framework that we use. It bases the whole thing.
+- 2. [Install MongoDB](http://docs.mongodb.org/manual/installation/)
+  if you plan to use account features. 
+
+To work on the server, you don't have to [install a separate Judge](https://github.com/BuggleInc/PLM-judge): 
+the student code will run directly on the server. This is not something
+that you want to do in a production settings as the student can stop
+your server with a simple ```System.exit(0);``` but this is sufficient
+for local developments.
+
+### Getting the application code
+
+    git clone git@github.com:BuggleInc/webPLM.git
+
+### Starting the server
+
+Once you cloned the webPLM repository, you can run the application in
+production mode by running ```activator start ``` (from its root
+directory).
+
+If you prefer to run it in debug mode (where it reloads everything
+automatically when files change), use ```activator ~run``` instead.
+Remove the ~ so that it only reloads when you reload the page in the
+browser.
+
+To access to your application, browse to <http://localhost:9000> If
+you want to start it on port 8080 instead, use ```activator "~run
+8080"```
+
 # Working on the heavy Java client
 
 Please note that you should not work on that code base anymore, but
