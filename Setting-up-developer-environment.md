@@ -36,16 +36,16 @@ infrastructure), you need to
 you don't need these if you want to develop or adapt the pedagogical
 content or the core features.
 
-If you need to [install a separate
-Judge](https://github.com/BuggleInc/PLM-judge) either because you want
-to deploy the PLM in production or because you want to work on the
-Judge itself, you should follow the instructions given in that
-project. It's a bit difficult right now, and we will extend the
+You may want to [install a separate Judge](https://github.com/BuggleInc/PLM-judge),
+to use the PLM in production or to improve on the Judge itself. The
+instructions are rather cumbersome for now, and we will extend the
 instructions here once it clarifies.
 
 ### Getting the application code
 
     git clone git@github.com:BuggleInc/webPLM.git
+
+This will give you a ready to use installation.
 
 ### Starting the server
 
