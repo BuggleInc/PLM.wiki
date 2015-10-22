@@ -16,7 +16,7 @@ But this complexifies the infrastructure so we often don't do so when
 working on the PLM. We call the execution sandboxes the [PLM
 Judges](https://github.com/BuggleInc/PLM-judge). If you use one, the
 server will forward the learner code to the judge through a RabbitMQ
-messaging queue, so that you can easily plug several judge to deal
+messaging queue, so that you can easily plug several judges to deal
 with your workload. 
 
 When the code gets executed (either on the server directly or
