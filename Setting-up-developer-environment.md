@@ -74,17 +74,19 @@ javascript), just hack the code in the webPLM repository.
 If you want to change the pedagogical content (missions and
 challenges, ie exercises and lessons), the universes or the core of
 the library, it gets a bit tricky because theses bits don't live in
-the webPLM repository. Instead, they are currently used directly from
-a modified jarfile of the heavy client. So you need to checkout the
-```library``` branch of PLM, do your changes, recompile a jarfile, and
-copy it back in the webPLM source tree:
+the webPLM repository, but in the main PLM one instead. So you need to
+checkout the PLM, do your changes, recompile a jarfile, and copy it
+back in the webPLM source tree: 
 
-    git clone git@github.com:BuggleInc/PLM.git --branch library
+    git clone git@github.com:BuggleInc/PLM.git
     cd PLM
     (edit the files you want)
     ant dist
     cp dist/plm-2.6*jar path_to_webPLM/lib
     (restart webPLM if not run in debug mode)
+
+While you are at it, please consider
+[starring](https://help.github.com/articles/about-stars/) the PLM ;)
 
 # Working on the heavy Java client
 
@@ -97,14 +99,11 @@ If you have a Github account, consider forking the repo in case you want to send
 us your work via pull requests. If not, simply clone our git repository, for
 example by typing
 
-    git clone git@github.com:BuggleInc/PLM.git
+    git clone git@github.com:BuggleInc/PLM.git --branch javaUI
 
 on the command line. But this is somehow cumbersome as you will have to deal
 with the git interface by yourself. In particular, when you change something,
 you have to extract the diff by yourself and send it per email.
-
-While you are at it, please consider
-[starring](https://help.github.com/articles/about-stars/) the PLM ;)
 
 ### Eclipse set up
 
