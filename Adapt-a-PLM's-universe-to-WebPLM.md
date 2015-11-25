@@ -21,7 +21,7 @@ The unified format we have chosen is [JSON](http://www.json.org/).
   - This object will implement methods to generate a **JsonObject** representing the world's state
   - You may want to look at [Playframework's documentation about JSON](https://www.playframework.com/documentation/2.4.x/ScalaJson) to learn how to generate a **JsonObject**
 - According to the universe, the entity may also contains needed data.
-  - In this case, you also need to add in https://github.com/BuggleInc/webPLM/tree/master/app/json/entity the _\<universeEntity\>ToJson_ object
+  - In this case, we also need to add in https://github.com/BuggleInc/webPLM/tree/master/app/json/entity the _\<universeEntity\>ToJson_ object
   - As before, this object will implement methods to generate a **JsonObject** representing the entity
 - In https://github.com/BuggleInc/webPLM/blob/master/app/json/world/WorldToJson.scala#L32-L59, add the case corresponding to the new supported universe
 
@@ -38,13 +38,30 @@ We now need to implement the simplified client's model of the world:
 
 ### Implement the drawing method
 
-- In the universe's directory, add _\<universe\>worldview.factory.js
+- In the universe's directory, add _\<universe\>worldview.factory.js_
   - This service has to provide the method _draw()_
   - To implement _draw()_, you can use:
-    - [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+    - [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
     - The DOM using HTML elements and CSS
 
 ### Add the new universe to supported universes
+
+All we need to do now is to edit https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L239-L259 to add the new universe's case.
+You need to set:
+- _exercise.tabs_, the tabs which will allow the user to switch from the working world to the objective one
+  - _name_ is the label of the tab
+  - _worldKind_ is the kind of world which will be displayed. Two values are available:
+    - _current_, the user's working copy
+    - _answer_, the objective world
+  - _tabNumber_, the tab's index
+  - _drawFnct_, the function _draw()_ used to represent this world
+- _exercise.drawFnct_, the initial function _draw()_ to use
+- _exercise.animationPlayerNeeded_, if the component allowing to switch between state should be shown or not
+- _world_, the world's model
+
+And finally we need to initialize the drawing service used with _draw()_:
+- _initCanvas(drawFnct);_
+- _initDrawWithDOM(drawFnct);_
 
 ## The world's evolution
 
