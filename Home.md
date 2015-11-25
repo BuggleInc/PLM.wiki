@@ -26,3 +26,4 @@ Have a look at these pages if you plan to hack on the PLM itself.
 * [[Code organization]]: This page is not very informative yet :(
 * [[Adding a new programming language]]: If you want more than Java, Python, Scala and C.
 * [[Porting an exercise to Blockly]]: That programming language is a bit specific.
+* [[Adapt a PLM's universe to WebPLM]]: The workflow to adapt an universe
