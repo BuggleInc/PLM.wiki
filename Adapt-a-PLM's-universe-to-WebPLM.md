@@ -8,8 +8,8 @@ The first one is to implement the new world's representation.
 In order to represent a world, we implemented the following workflow:
 
 - The server convert and send the world's data to the client
-- The client initialized its local model according to the received data
-- The client draw the world representation from its local model
+- The client initializes its local model according to the received data
+- The client draws the world representation from its local model
 
 ### Convert the world's model into a unified format
 
@@ -18,16 +18,37 @@ The unified format we have chosen is [JSON](http://www.json.org/).
 **Remember that the client only need to draw the world, so don't put everything into the JSON result but only what is needed**
 
 - In https://github.com/BuggleInc/webPLM/tree/master/app/json/world, add _\<universe\>WorldToJson_
-  - This object will implement methods to 
-  - You may want to look at [Playframework's documentation about JSON](https://www.playframework.com/documentation/2.4.x/ScalaJson) to learn how to generate **JsonObject**.
+  - This object will implement methods to generate a **JsonObject** representing the world's state
+  - You may want to look at [Playframework's documentation about JSON](https://www.playframework.com/documentation/2.4.x/ScalaJson) to learn how to generate a **JsonObject**
+- According to the universe, the entity may also contains needed data.
+  - In this case, you also need to add in https://github.com/BuggleInc/webPLM/tree/master/app/json/entity the _\<universeEntity\>ToJson_ object
+  - As before, this object will implement methods to generate a **JsonObject** representing the entity
+- In https://github.com/BuggleInc/webPLM/blob/master/app/json/world/WorldToJson.scala#L32-L59, add the case corresponding to the new supported universe
 
 ### Implement the simplified model
 
+We now need to implement the simplified client's model of the world:
+
+- In https://github.com/BuggleInc/webPLM/tree/master/public/app/models/universe, create the _\<universe\>_ directory
+- Add _\<universe\>world.factory.js_ into this directory
+  - This file will contain the world's simplified model
+  - The model's constructor will use the received json as parameter
+  - The methods _getEntity()_, _clone()_ and _setState()_ are needed for now
+  - You can copy [TurtleWorld.setState()](https://github.com/BuggleInc/webPLM/blob/master/public/app/models/universe/turtle/turtleworld.factory.js#L65-L85) to implement the later
+
 ### Implement the drawing method
+
+- In the universe's directory, add _\<universe\>worldview.factory.js
+  - This service has to provide the method _draw()_
+  - To implement _draw()_, you can use:
+    - [Canvas](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+    - The DOM using HTML elements and CSS
+
+### Add the new universe to supported universes
 
 ## The world's evolution
 
-The second step is to implement 
+The documentation about this step will be completed soon!
 
 ### Generate operations server-side
 
