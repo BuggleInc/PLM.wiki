@@ -46,6 +46,25 @@ We now need to implement the simplified client's model of the world:
 
 ### Add the new universe to supported universes
 
+#### Regenerate the PLM's jar file
+
+We may need to add the lesson which use this new universe.
+In this case, we need to: 
+
+* Add the lesson to the list of enabled lessons
+    * Just put its name into the [list](https://github.com/BuggleInc/PLM/blob/master/src/plm/core/model/Game.java#L112-L117)
+* Update the PLM's jar used by webPLM
+    * How to do is described in [[Setting up developer environment#modifying-the-webplm]]
+
+#### Add new script files to the HTML
+
+We need to reference in the HTML to make the new data models available.
+Just add the scripts to [index.scala.html](https://github.com/BuggleInc/webPLM/blob/master/app/views/index.scala.html#L193).
+
+#### Handle the new type of world in ExerciseController
+
+First, inject the new models in the controller by adding them to the directive `$inject` [(exercise.controller.js#L8-L24)](https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L8-L24) and to the constructor [(exercise.controller.js#L26-L39)](https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L26-L39). Be sure to respect **the same order in both** otherwise some nasty bugs are bound to appear!
+
 All we need to do now is to edit https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L239-L259 to add the new universe's case.
 You need to set:
 - _exercise.tabs_, the tabs which will allow the user to switch from the working world to the objective one
@@ -54,10 +73,10 @@ You need to set:
     - _current_, the user's working copy
     - _answer_, the objective world
   - _tabNumber_, the tab's index
-  - _drawFnct_, the function _draw()_ used to represent this world
+  - __, the function _draw()_ used to represent this world
 - _exercise.drawFnct_, the initial function _draw()_ to use
 - _exercise.animationPlayerNeeded_, if the component allowing to switch between state should be shown or not
-- _world_, the world's model
+- _world_, thedrawFnct world's model
 
 And finally we need to initialize the drawing service used with _draw()_:
 - _initCanvas(drawFnct);_
