@@ -28,7 +28,8 @@ javascript that does all the animation magic.
 ### Getting the dependencies
 
 [Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
-That's the application framework that we use. It bases the whole thing.
+That's the application framework that we use. It bases the whole thing. 
+Play! requires Java version 8.
   
 If you want to use or modify the account features (logging to the
 infrastructure), you need to 
