@@ -20,3 +20,5 @@
 * [[Adding a new programming language]]
 * [[Porting an exercise to Blockly]]
 * [[Adapt a PLM's universe to WebPLM]]
+  * [[Adapt the world's representation]]
+  * [[Adapt the world's evolution]]
