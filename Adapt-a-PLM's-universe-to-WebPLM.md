@@ -86,6 +86,17 @@ And finally we need to initialize the drawing service used with _draw()_:
 
 The documentation about this step will be completed soon!
 
+Before going into full details, here is the workflow of the world evolution:
+
+- When the user submit its code, a new entity is created and run
+- Each time the world or the entity are modified by the user's code, a corresponding operation is created
+  - For example, [MoveBuggleOperation](https://github.com/BuggleInc/PLM/blob/master/src/plm/universe/bugglequest/MoveBuggleOperation.java) when a buggle moves, [ChangeCellColor](https://github.com/BuggleInc/PLM/blob/master/src/plm/universe/bugglequest/ChangeCellColor.java) when a buggle paints a cell.
+- These new operations are send to the browser after each _stepUI()_.
+- The client identifies the operations according to their type and generates corresponding objects.
+- These objects owns 2 main methods:
+  - _apply()_, which update the world or the entity model according to the action
+  - _reverse()_, which allow to reset the world or the entity to their previous state
+
 ### Generate operations server-side
 
 ### Handle operations client-side
