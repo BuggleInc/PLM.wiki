@@ -110,4 +110,10 @@ Now, we need to send the new operations to the client.
 
 ### Send operations to the client
 
+To send the new operations, we need to update webPLM:
+
+- In the folder https://github.com/BuggleInc/webPLM/tree/master/app/json/operation, add a new file *\<entity's name\>OperationToJson*. This file, like [BuggleOperationToJson](https://github.com/BuggleInc/webPLM/blob/master/app/json/operation/BuggleOperationToJson.scala), will provide methods to format the new operations into JSON.
+- In [OperationToJson](https://github.com/BuggleInc/webPLM/blob/master/app/json/operation/OperationToJson.scala), add to the pattern matching a new case to handle your new operations.
+
 ### Handle operations client-side
+
