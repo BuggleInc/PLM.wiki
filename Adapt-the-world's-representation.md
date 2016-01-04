@@ -1,0 +1,82 @@
+## The world's representation
+
+The first step to adapt an existing PLM's universe to webPLM is to implement the new world's representation.
+In order to represent a world, we implemented the following workflow:
+
+- The server convert and send the world's data to the client
+- The client initializes its local model according to the received data
+- The client draws the world representation from its local model
+
+### Convert the world's model into a unified format
+
+The first step is to add conversion methods to transmit the world's data to the client.
+The unified format we have chosen is [JSON](http://www.json.org/).
+**Remember that the client only need to draw the world, so don't put everything into the JSON result but only what is needed**
+
+- In https://github.com/BuggleInc/webPLM/tree/master/app/json/world, add _\<universe\>WorldToJson_
+  - This object will implement methods to generate a **JsonObject** representing the world's state
+  - You may want to look at [Playframework's documentation about JSON](https://www.playframework.com/documentation/2.4.x/ScalaJson) to learn how to generate a **JsonObject**
+- According to the universe, the entity may also contains needed data.
+  - In this case, we also need to add in https://github.com/BuggleInc/webPLM/tree/master/app/json/entity the _\<universeEntity\>ToJson_ object
+  - As before, this object will implement methods to generate a **JsonObject** representing the entity
+- In https://github.com/BuggleInc/webPLM/blob/master/app/json/world/WorldToJson.scala#L32-L59, add the case corresponding to the new supported universe
+
+### Implement the simplified model
+
+We now need to implement the simplified client's model of the world:
+
+- In https://github.com/BuggleInc/webPLM/tree/master/public/app/models/universe, create the _\<universe\>_ directory
+- Add _\<universe\>world.factory.js_ into this directory
+  - This file will contain the world's simplified model
+  - The model's constructor will use the received json as parameter
+  - The methods _getEntity()_, _clone()_ and _setState()_ are needed for now
+  - You can copy [TurtleWorld.setState()](https://github.com/BuggleInc/webPLM/blob/master/public/app/models/universe/turtle/turtleworld.factory.js#L65-L85) to implement the later
+
+### Implement the drawing method
+
+- In the universe's directory, add _\<universe\>worldview.factory.js_
+  - This service has to provide the method _draw()_
+  - To implement _draw()_, you can use:
+    - [Canvas API](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+    - The DOM using HTML elements and CSS
+
+### Add the new universe to supported universes
+
+#### Regenerate the PLM's jar file
+
+We may need to add the lesson which use this new universe.
+In this case, we need to: 
+
+* Add the lesson to the list of enabled lessons
+    * Just put its name into the [list](https://github.com/BuggleInc/PLM/blob/master/src/plm/core/model/Game.java#L112-L117)
+* Update the PLM's jar used by webPLM
+    * How to do is described in [[Setting up developer environment#modifying-the-webplm]]
+
+#### Add new script files to the HTML
+
+We need to reference in the HTML to make the new data models available.
+Just add the scripts to [index.scala.html](https://github.com/BuggleInc/webPLM/blob/master/app/views/index.scala.html#L193).
+
+#### Handle the new type of world in ExerciseController
+
+First, inject the new models in the controller by adding them to the directive `$inject` [(exercise.controller.js#L8-L24)](https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L8-L24) and to the constructor [(exercise.controller.js#L26-L39)](https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L26-L39). Be sure to respect **the same order in both** otherwise some nasty bugs are bound to appear!
+
+All we need to do now is to edit https://github.com/BuggleInc/webPLM/blob/master/public/app/exercise/exercise.controller.js#L239-L259 to add the new universe's case.
+You need to set:
+- _exercise.tabs_, the tabs which will allow the user to switch from the working world to the objective one
+  - _name_ is the label of the tab
+  - _worldKind_ is the kind of world which will be displayed. Two values are available:
+    - _current_, the user's working copy
+    - _answer_, the objective world
+  - _tabNumber_, the tab's index
+  - __, the function _draw()_ used to represent this world
+- _exercise.drawFnct_, the initial function _draw()_ to use
+- _exercise.animationPlayerNeeded_, if the component allowing to switch between state should be shown or not
+- _world_, thedrawFnct world's model
+
+And finally we need to initialize the drawing service used with _draw()_:
+- _initCanvas(drawFnct);_
+- _initDrawWithDOM(drawFnct);_
+
+Congratulations, the world will (or at least should) now be correctly displayed!
+To continue to adapt the universe to webPLM, you may want to take a look at [[Adapt the world's evolution]].
