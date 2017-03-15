@@ -25,7 +25,7 @@ snapshots of the world state that should be presented graphically to
 the learner. The server then returns these json strings back to the
 javascript that does all the animation magic.
 
-### Getting the dependencies
+### Getting the dependencies
 
 [Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
 That's the application framework that we use. It bases the whole thing. 
@@ -48,7 +48,7 @@ instructions here once it clarifies.
 
 This will give you a ready to use installation.
 
-### Starting the server
+### Starting the server
 
 Once you cloned the webPLM repository, you can run the application in
 production mode by running ```activator start ``` (from its root
