@@ -20,6 +20,8 @@ forward the learner code to the judge through a RabbitMQ messaging
 queue, so that you can easily plug several judges to deal with your
 workload. 
 
+![Overview of the distributed mode](https://raw.githubusercontent.com/wiki/BuggleInc/PLM/PLM-overview.png)
+
 But if you only want to run the PLM for yourself, you can save this
 extra complexity, and have the Play server execute the student code
 internally. PLM will still act as web server, but with almost no
