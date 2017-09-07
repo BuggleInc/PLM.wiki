@@ -8,18 +8,24 @@ When the learner types the code in the web browser, the javascript of
 the page sends the code to the server using a websocket and waits for
 the answer.
 
-In production, we need to sandbox the student code or a simple
-```System.exit(0)``` in the student code will shut down your server
-(and much worse things can happen).
+In production, we need to sandbox the student code execution, to
+protect the application server from the code submitted by the
+students. Otherwise, a simple ```System.exit(0)``` is enough to shut
+the application server down. But these execution sandboxes (called the
+[PLM Judges](https://github.com/BuggleInc/PLM-judge)) are optional: if
+you run you own local server, it directly executes the source code
+that you provide. When executing locally, we assume that you trust
+yourself. When using this separated execution mode, the server will
+forward the learner code to the judge through a RabbitMQ messaging
+queue, so that you can easily plug several judges to deal with your
+workload. 
 
-But this complexifies the infrastructure so we often don't do so when
-working on the PLM. We call the execution sandboxes the [PLM
-Judges](https://github.com/BuggleInc/PLM-judge). If you use one, the
-server will forward the learner code to the judge through a RabbitMQ
-messaging queue, so that you can easily plug several judges to deal
-with your workload. 
+But if you only want to run the PLM for yourself, you can save this
+extra complexity, and have the Play server execute the student code
+internally. PLM will still act as web server, but with almost no
+dependency and absolutely no extra complexity.
 
-When the code gets executed (either on the server directly or
+Once the code gets executed (either on the server directly or
 sandboxed by a judge), it produces the animation steps. They are
 snapshots of the world state that should be presented graphically to
 the learner. The server then returns these json strings back to the
