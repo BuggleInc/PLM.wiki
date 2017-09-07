@@ -33,6 +33,10 @@ snapshots of the world state that should be presented graphically to
 the learner. The server then returns these json strings back to the
 javascript that does all the animation magic.
 
+TODO: for now, the animation steps are not snapshots, but operations
+that must be applied on a world to get the next one. We plan to change
+the code according to the description on this page.
+
 ### Getting the dependencies
 
 [Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
