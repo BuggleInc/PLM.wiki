@@ -37,6 +37,9 @@ TODO: for now, the animation steps are not snapshots, but operations
 that must be applied on a world to get the next one. We plan to change
 the code according to the description on this page.
 
+TODO: despite what is depicted, it is currently impossible to send bug
+reports using GitLab. This is something we plan to add at some point.
+
 ### Getting the dependencies
 
 [Install the Play Framework](https://www.playframework.com/documentation/2.3.x/Installing).
