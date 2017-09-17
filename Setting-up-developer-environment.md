@@ -69,16 +69,16 @@ This will give you a ready to use installation.
 ### Starting the server
 
 Once you cloned the webPLM repository, you can run the application in
-production mode by running ```activator start ``` (from its root
+production mode by running ```sbt start ``` (from its root
 directory).
 
 If you prefer to run it in debug mode (where it reloads everything
-automatically when files change), use ```activator ~run``` instead.
+automatically when files change), use ```sbt ~run``` instead.
 Remove the ~ so that it only reloads when you reload the page in the
 browser.
 
 To access to your application, browse to <http://localhost:9000> If
-you want to start it on port 8080 instead, use ```activator "~run
+you want to start it on port 8080 instead, use ```sbt "~run
 8080"```
 
 ### Modifying the webPLM
