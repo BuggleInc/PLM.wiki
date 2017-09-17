@@ -59,9 +59,12 @@ instructions here once it clarifies.
 
 ### Getting the application code
 
-    git clone git@github.com:BuggleInc/webPLM.git
+    git clone git@github.com:BuggleInc/webPLM.git  # Get the web application
+    cd webPLM
+    git submodule init   # Setup the dependency on the PLM library
+    git submodule update # the PLM library is now in deps/PLM
 
-This will give you a ready to use installation.
+This will give you a ready to use installation. 
 
 ### Starting the server
 
